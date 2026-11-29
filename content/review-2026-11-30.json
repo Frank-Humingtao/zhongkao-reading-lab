@@ -1,0 +1,2151 @@
+{
+  "words": {
+    "album": [
+      "唱片；专辑",
+      "albums"
+    ],
+    "attic": [
+      "阁楼",
+      "attics"
+    ],
+    "backyard": [
+      "后院"
+    ],
+    "band": [
+      "乐队",
+      "bands"
+    ],
+    "below": [
+      "在……下面"
+    ],
+    "bite": [
+      "咬；一口",
+      "bites",
+      "bit",
+      "bitten"
+    ],
+    "board": [
+      "木板；布告牌；上船",
+      "boards",
+      "boarded",
+      "boarding"
+    ],
+    "broadcast": [
+      "广播",
+      "broadcasts",
+      "broadcasting"
+    ],
+    "broom": [
+      "扫帚",
+      "brooms"
+    ],
+    "cab": [
+      "驾驶室",
+      "cabs"
+    ],
+    "camp": [
+      "营地；野营",
+      "camps",
+      "camped",
+      "camping"
+    ],
+    "canoe": [
+      "独木舟",
+      "canoes"
+    ],
+    "caption": [
+      "图注；字幕",
+      "captions"
+    ],
+    "chart": [
+      "图表",
+      "charts"
+    ],
+    "cheer": [
+      "欢呼；喝彩",
+      "cheers",
+      "cheered",
+      "cheering"
+    ],
+    "chimney": [
+      "烟囱",
+      "chimneys"
+    ],
+    "composition": [
+      "作文；作曲",
+      "compositions"
+    ],
+    "construction": [
+      "建造；建筑",
+      "constructions"
+    ],
+    "cotton": [
+      "棉；棉花"
+    ],
+    "demand": [
+      "要求",
+      "demands",
+      "demanded",
+      "demanding"
+    ],
+    "dialogue": [
+      "对话",
+      "dialogues"
+    ],
+    "dive": [
+      "跳水；潜入",
+      "dives",
+      "dived",
+      "diving"
+    ],
+    "drown": [
+      "淹死；淹没",
+      "drowns",
+      "drowned",
+      "drowning"
+    ],
+    "estimate": [
+      "估计",
+      "estimates",
+      "estimated",
+      "estimating"
+    ],
+    "federal": [
+      "联邦的；中央的"
+    ],
+    "fetch": [
+      "（去）取来；（去）带来",
+      "fetches",
+      "fetched",
+      "fetching"
+    ],
+    "forecast": [
+      "预报",
+      "forecasts",
+      "forecasting"
+    ],
+    "forum": [
+      "论坛；讨论会",
+      "forums"
+    ],
+    "grown-up": [
+      "成年人；大人",
+      "grown-ups"
+    ],
+    "harness": [
+      "利用；驾驭；套上挽具",
+      "harnesses",
+      "harnessed",
+      "harnessing"
+    ],
+    "hurry": [
+      "赶快；急忙",
+      "hurries",
+      "hurried",
+      "hurrying"
+    ],
+    "institute": [
+      "学院；学会",
+      "institutes"
+    ],
+    "interstellar": [
+      "星际的"
+    ],
+    "kind-hearted": [
+      "好心的"
+    ],
+    "lifelong": [
+      "终身的"
+    ],
+    "loudspeaker": [
+      "扩音器；扬声器",
+      "loudspeakers"
+    ],
+    "magnificent": [
+      "壮丽的；华丽的"
+    ],
+    "matter": [
+      "事情；要紧",
+      "matters",
+      "mattered"
+    ],
+    "middle": [
+      "中间；当中"
+    ],
+    "opera": [
+      "歌剧",
+      "operas"
+    ],
+    "operation": [
+      "手术；操作；行动",
+      "operations"
+    ],
+    "parcel": [
+      "包裹",
+      "parcels"
+    ],
+    "pattern": [
+      "式样；规律；图案",
+      "patterns"
+    ],
+    "peck": [
+      "啄",
+      "pecks",
+      "pecked",
+      "pecking"
+    ],
+    "period": [
+      "时期；一节课",
+      "periods"
+    ],
+    "plate": [
+      "盘子",
+      "plates"
+    ],
+    "pleasant": [
+      "愉快的；令人愉快的"
+    ],
+    "present": [
+      "礼物；出席的；呈现",
+      "presents",
+      "presented",
+      "presenting"
+    ],
+    "procrastinate": [
+      "拖延",
+      "procrastinates",
+      "procrastinated",
+      "procrastinating"
+    ],
+    "purse": [
+      "钱包",
+      "purses"
+    ],
+    "quantitative": [
+      "数量的"
+    ],
+    "quiet": [
+      "安静的；寂静的",
+      "quieter",
+      "quietest"
+    ],
+    "race": [
+      "比赛；赛跑",
+      "races",
+      "raced",
+      "racing"
+    ],
+    "rattle": [
+      "发出格格声",
+      "rattles",
+      "rattled",
+      "rattling"
+    ],
+    "rehearse": [
+      "排练；预演",
+      "rehearses",
+      "rehearsed",
+      "rehearsing"
+    ],
+    "rent": [
+      "租金；租用",
+      "rents",
+      "rented",
+      "renting"
+    ],
+    "ride": [
+      "骑；乘车",
+      "rides",
+      "rode",
+      "ridden",
+      "riding"
+    ],
+    "rough": [
+      "粗糙的；粗略的"
+    ],
+    "sail": [
+      "航行；帆",
+      "sails",
+      "sailed",
+      "sailing"
+    ],
+    "scarecrow": [
+      "稻草人",
+      "scarecrows"
+    ],
+    "seat": [
+      "座位",
+      "seats"
+    ],
+    "secretary": [
+      "秘书",
+      "secretaries"
+    ],
+    "shake": [
+      "摇动；晃动",
+      "shakes",
+      "shook",
+      "shaken",
+      "shaking"
+    ],
+    "shore": [
+      "岸",
+      "shores"
+    ],
+    "significant": [
+      "重要的；可观的"
+    ],
+    "sink": [
+      "下沉",
+      "sinks",
+      "sank",
+      "sunk",
+      "sinking"
+    ],
+    "skate": [
+      "溜冰",
+      "skates",
+      "skated",
+      "skating"
+    ],
+    "sleeve": [
+      "袖子",
+      "sleeves"
+    ],
+    "slide": [
+      "滑动；偷偷放入",
+      "slides",
+      "slid",
+      "sliding"
+    ],
+    "software": [
+      "软件"
+    ],
+    "stick": [
+      "木棍；粘住",
+      "sticks",
+      "stuck",
+      "sticking"
+    ],
+    "stitch": [
+      "一针；缝合",
+      "stitches",
+      "stitched",
+      "stitching"
+    ],
+    "stomach": [
+      "胃；腹部",
+      "stomachs"
+    ],
+    "tear": [
+      "眼泪；撕开",
+      "tears",
+      "tore",
+      "torn",
+      "tearing"
+    ],
+    "theatre": [
+      "剧院；戏院",
+      "theatres"
+    ],
+    "thirst": [
+      "口渴",
+      "thirsts"
+    ],
+    "thrive": [
+      "茁壮成长；兴旺",
+      "thrives",
+      "thrived",
+      "thriving"
+    ],
+    "tide": [
+      "潮汐",
+      "tides"
+    ],
+    "tomb": [
+      "坟墓；墓碑",
+      "tombs"
+    ],
+    "tourism": [
+      "旅游业"
+    ],
+    "tractor": [
+      "拖拉机",
+      "tractors"
+    ],
+    "trade": [
+      "贸易；交换",
+      "trades",
+      "traded",
+      "trading"
+    ],
+    "treat": [
+      "对待；款待",
+      "treats",
+      "treated",
+      "treating"
+    ],
+    "trophy": [
+      "奖杯",
+      "trophies"
+    ],
+    "tuck": [
+      "塞进；掖好",
+      "tucks",
+      "tucked",
+      "tucking"
+    ],
+    "vase": [
+      "花瓶",
+      "vases"
+    ],
+    "vet": [
+      "兽医",
+      "vets"
+    ],
+    "whale": [
+      "鲸",
+      "whales"
+    ],
+    "whole": [
+      "全部的；完整的"
+    ],
+    "wipe": [
+      "擦掉",
+      "wipes",
+      "wiped",
+      "wiping"
+    ],
+    "zillion": [
+      "无数；庞大的数字"
+    ]
+  },
+  "stories": [
+    {
+      "id": "review-2026-11-30-01",
+      "title": "The Tractor Cab",
+      "topic": "拖拉机驾驶室",
+      "picture": "清晨，一台拖拉机停在棉花田边，少年坐在驾驶室里，妹妹把擦干净的盘子递上去。",
+      "paragraphs": [
+        [
+          [
+            "The tractor stopped beside the cotton field.",
+            "拖拉机在棉花田边停了下来。"
+          ],
+          [
+            "Lin climbed into the cab and shut the door.",
+            "林爬进驾驶室，关上了门。"
+          ],
+          [
+            "The dirt road was rough after the rain.",
+            "雨后的土路很是崎岖。"
+          ]
+        ],
+        [
+          [
+            "\"Fetch a plate, please,\" he called.",
+            "他喊道：“请拿一只盘子来。”"
+          ],
+          [
+            "Mia fetched a plate from the basket.",
+            "米娅从篮子里取来一只盘子。"
+          ]
+        ],
+        [
+          [
+            "She wiped the dust off and handed it to the cab.",
+            "她把灰尘擦掉，把盘子递到驾驶室。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-02",
+      "title": "The Cotton Scarecrow",
+      "topic": "棉田里的稻草人",
+      "picture": "棉田中立着一个稻草人，一只鸟在它肩上啄食，孩子把一根粗糙的木棍塞进它的臂弯里。",
+      "paragraphs": [
+        [
+          [
+            "A scarecrow stood among the cotton plants.",
+            "一个稻草人站在棉花植株中间。"
+          ],
+          [
+            "The cotton was thriving this year.",
+            "今年的棉花长得很旺。"
+          ],
+          [
+            "A small bird pecked at the scarecrow's hat.",
+            "一只小鸟在啄稻草人的帽子。"
+          ]
+        ],
+        [
+          [
+            "Lin picked up a rough stick.",
+            "林捡起一根粗糙的木棍。"
+          ],
+          [
+            "He tucked the stick under the scarecrow's arm.",
+            "他把木棍塞进稻草人的臂弯里。"
+          ]
+        ],
+        [
+          [
+            "\"Now you can stand in the wind,\" he said.",
+            "他说：“现在你可以在风里站稳了。”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-03",
+      "title": "A Treat on a Plate",
+      "topic": "盘子里的款待",
+      "picture": "田边矮桌前，女孩把擦干净的盘子摆好，家人把简单的午饭当作一顿小小的款待。",
+      "paragraphs": [
+        [
+          [
+            "After work, Mia wiped a wooden plate.",
+            "干完活后，米娅擦干净一只木盘。"
+          ],
+          [
+            "She asked Lin to fetch water.",
+            "她让林去取水。"
+          ]
+        ],
+        [
+          [
+            "Grandma called the meal a treat.",
+            "奶奶把这顿饭称作一次款待。"
+          ],
+          [
+            "They sat near the tractor and ate slowly.",
+            "他们坐在拖拉机旁，慢慢吃着。"
+          ]
+        ],
+        [
+          [
+            "\"Treat the tools well,\" Grandma said.",
+            "奶奶说：“要好好爱惜工具。”"
+          ],
+          [
+            "Lin put the empty plate back in the cab.",
+            "林把空盘子放回驾驶室。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-04",
+      "title": "The Bird and the Stick",
+      "topic": "鸟和木棍",
+      "picture": "稻草人脚下，孩子挥着一根粗糙的木棍，赶走想啄棉花的小鸟，又把帽子塞紧。",
+      "paragraphs": [
+        [
+          [
+            "A bird came to peck the cotton again.",
+            "一只鸟又来啄棉花。"
+          ],
+          [
+            "Lin waved a stick at it, but not too hard.",
+            "林朝它挥了挥木棍，但并不太用力。"
+          ]
+        ],
+        [
+          [
+            "The scarecrow's hat was loose, so he tucked it down.",
+            "稻草人的帽子松了，于是他把帽子塞紧。"
+          ],
+          [
+            "The field still looked rough and dry.",
+            "田地看起来仍然又粗糙又干燥。"
+          ]
+        ],
+        [
+          [
+            "\"If we wipe the leaves, we can see the pests,\" Mia said.",
+            "米娅说：“如果我们把叶子擦干净，就能看见害虫。”"
+          ],
+          [
+            "Even in dry weather, some plants can thrive.",
+            "即使在干燥的天气里，有些植株仍能茁壮成长。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-05",
+      "title": "After the Harvest",
+      "topic": "收工之后",
+      "picture": "夕阳下，拖拉机驶离棉田，稻草人还站在地里，孩子们把最后一点食物从驾驶室里取出来。",
+      "paragraphs": [
+        [
+          [
+            "The tractor left the cotton field near evening.",
+            "将近傍晚时，拖拉机离开了棉花田。"
+          ],
+          [
+            "Lin jumped down from the cab.",
+            "林从驾驶室跳了下来。"
+          ]
+        ],
+        [
+          [
+            "Mia fetched the last piece of bread as a treat for the bird.",
+            "米娅取出最后一块面包，当作给那只鸟的款待。"
+          ],
+          [
+            "The bird pecked once and flew to the scarecrow.",
+            "那只鸟啄了一下，飞到了稻草人上。"
+          ]
+        ],
+        [
+          [
+            "\"Our plants will thrive again after rain,\" Lin said.",
+            "林说：“下雨之后，我们的植株还会再长起来。”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-06",
+      "title": "The Last Plate",
+      "topic": "最后一只盘子",
+      "picture": "农舍厨房里，女孩擦着最后一只盘子，男孩把粗糙的木棍靠在门边，窗外能看见静止的拖拉机。",
+      "paragraphs": [
+        [
+          [
+            "Mia wiped the last plate and set it down.",
+            "米娅擦完最后一只盘子，把它放下。"
+          ],
+          [
+            "Lin stood the rough stick by the door.",
+            "林把那根粗糙的木棍靠在门边。"
+          ]
+        ],
+        [
+          [
+            "\"Don't leave tools in the tractor cab,\" Grandma said.",
+            "奶奶说：“别把工具留在拖拉机驾驶室里。”"
+          ],
+          [
+            "She had a small treat ready for them.",
+            "她已经为他们准备好一份小小的款待。"
+          ]
+        ],
+        [
+          [
+            "The old scarecrow was still out in the dark.",
+            "那座旧稻草人还站在黑暗的田里。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-07",
+      "title": "Camp by the Shore",
+      "topic": "岸边的营地",
+      "picture": "湖岸边支起一顶帐篷，两艘独木舟停在浅水里，孩子们提着水壶走在湿沙上。",
+      "paragraphs": [
+        [
+          [
+            "They set up camp near the shore.",
+            "他们在岸边支起了营地。"
+          ],
+          [
+            "Two canoes waited in the low tide.",
+            "两艘独木舟停在低潮的浅水里。"
+          ]
+        ],
+        [
+          [
+            "Jun had a great thirst after the walk.",
+            "走完路后，军渴得厉害。"
+          ],
+          [
+            "He did not dive; the water was cold.",
+            "他没有跳水，因为水很冷。"
+          ]
+        ],
+        [
+          [
+            "A tin cup rattled in his bag.",
+            "他包里的铁杯格格作响。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-08",
+      "title": "The Canoe on the Tide",
+      "topic": "潮水上的独木舟",
+      "picture": "涨潮时，一艘独木舟被推向湖岸，少年把一面小帆收好，同伴在旁边提醒不要落水。",
+      "paragraphs": [
+        [
+          [
+            "The tide rose and moved the canoe.",
+            "潮水上涨，推动了独木舟。"
+          ],
+          [
+            "Lin lifted a small sail.",
+            "林举起一面小帆。"
+          ]
+        ],
+        [
+          [
+            "\"If you fall, the water may drown you,\" a teacher said.",
+            "一位老师说：“如果你掉下去，水可能会把你淹没。”"
+          ],
+          [
+            "Mia did not want anyone to drown.",
+            "米娅不想让任何人被淹没。"
+          ]
+        ],
+        [
+          [
+            "They pulled the canoe back to the shore.",
+            "他们把独木舟拉回了岸边。"
+          ],
+          [
+            "Something rattled under a bag.",
+            "袋子下面有什么东西在格格作响。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-09",
+      "title": "Don't Dive Too Deep",
+      "topic": "不要潜得太深",
+      "picture": "清澈的湖边，一个孩子刚要跳水，同伴在岸上拦住他，远处一只鲸鱼形状的风筝在营地上方飞着。",
+      "paragraphs": [
+        [
+          [
+            "\"Don't dive from the rock,\" Mia said.",
+            "米娅说：“不要从岩石上跳下去。”"
+          ],
+          [
+            "The lake can drown a swimmer who isn't ready.",
+            "湖水可能会淹没还没准备好的游泳者。"
+          ]
+        ],
+        [
+          [
+            "A kite in the shape of a whale flew above the camp.",
+            "一只鲸鱼形状的风筝在营地上方飞着。"
+          ],
+          [
+            "Jun's throat was dry with thirst.",
+            "军渴得喉咙发干。"
+          ]
+        ],
+        [
+          [
+            "They sat on the shore and drank slowly.",
+            "他们坐在岸边，慢慢喝着水。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-10",
+      "title": "A Sail and a Whale",
+      "topic": "帆和鲸",
+      "picture": "湖面上小船扬着白帆，孩子们指着远处深色的大鱼，船桨在船舷上轻轻碰出声响。",
+      "paragraphs": [
+        [
+          [
+            "In the afternoon they could sail farther from the shore.",
+            "下午，他们可以从岸边航行得更远一些。"
+          ],
+          [
+            "Someone pointed and cried, \"A whale!\"",
+            "有人指着远处喊道：“一头鲸！”"
+          ]
+        ],
+        [
+          [
+            "It was only a big dark fish, but it did not sink.",
+            "那其实只是一条大暗色鱼，但它并没有下沉。"
+          ],
+          [
+            "The canoe moved with the tide.",
+            "独木舟随着潮水移动。"
+          ]
+        ],
+        [
+          [
+            "A paddle rattled against the side.",
+            "一支桨在船舷上格格作响。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-11",
+      "title": "Skates by the Lake",
+      "topic": "湖边的冰鞋",
+      "picture": "冬日结冰的湖边，孩子穿着冰鞋在岸边滑行，营地的旗子在杆上轻轻作响。",
+      "paragraphs": [
+        [
+          [
+            "In winter the camp returned to the lake.",
+            "冬天，这支营地又回到了湖边。"
+          ],
+          [
+            "Mia put on her skates by the frozen water.",
+            "米娅在结冰的水边穿上冰鞋。"
+          ]
+        ],
+        [
+          [
+            "She did not dive; she learned to skate near the edge.",
+            "她没有跳水，而是在靠近岸边的地方学溜冰。"
+          ],
+          [
+            "If the ice broke, a person could sink and drown.",
+            "如果冰裂开，人可能会下沉，被淹没。"
+          ]
+        ],
+        [
+          [
+            "The cold wind made their thirst feel sharper.",
+            "冷风让他们觉得更渴了。"
+          ],
+          [
+            "A loose flag rattled on a pole.",
+            "一面松动的旗子在杆上格格作响。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-12",
+      "title": "The Boat That Would Not Sink",
+      "topic": "不肯下沉的小船",
+      "picture": "夏天，孩子们收起小帆，推着独木舟离开营地，一只鲸鱼玩具在浅水里浮着。",
+      "paragraphs": [
+        [
+          [
+            "They packed the camp at noon.",
+            "中午，他们收拾好了营地。"
+          ],
+          [
+            "Lin folded the sail and set it in the canoe.",
+            "林把帆折好，放进独木舟里。"
+          ]
+        ],
+        [
+          [
+            "\"This old canoe will not sink,\" he said.",
+            "他说：“这艘旧独木舟不会下沉。”"
+          ],
+          [
+            "A toy whale floated on the water.",
+            "一只玩具鲸浮在水面上。"
+          ]
+        ],
+        [
+          [
+            "Jun still felt thirst, so he finished his bottle.",
+            "军还是觉得口渴，于是把瓶子里的水喝完了。"
+          ],
+          [
+            "Mia wanted to skate again when winter came.",
+            "米娅想等冬天来了再去溜冰。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-13",
+      "title": "One More Dive",
+      "topic": "再跳一次",
+      "picture": "夏末平静的湖面上，女孩站在低石上准备跳水，男孩在浅滩里举着一只鲸鱼玩具和一双冰鞋。",
+      "paragraphs": [
+        [
+          [
+            "Late in the day, Mia did one short dive.",
+            "天色将晚时，米娅又短短地跳了一次水。"
+          ],
+          [
+            "Lin held the toy whale so it would not sink.",
+            "林托着那只玩具鲸，不让它下沉。"
+          ]
+        ],
+        [
+          [
+            "\"We can sail tomorrow,\" he said.",
+            "他说：“我们明天可以去航行。”"
+          ],
+          [
+            "Jun packed his skates for the bus.",
+            "军把冰鞋装好，准备上公共汽车。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-14",
+      "title": "Rehearsal at the Theatre",
+      "topic": "剧院里的排练",
+      "picture": "学校剧院的舞台上，一支乐队正在排练，扩音器摆在第一排座位旁边，老师拿着对白稿。",
+      "paragraphs": [
+        [
+          [
+            "The school band came to the theatre to rehearse.",
+            "学校乐队来到剧院排练。"
+          ],
+          [
+            "A loudspeaker stood beside the first seat.",
+            "一只扩音器立在第一排座位旁边。"
+          ]
+        ],
+        [
+          [
+            "The teacher asked for a short dialogue on stage.",
+            "老师要求在舞台上表演一小段对话。"
+          ],
+          [
+            "After the last line, a cheer rose from the back.",
+            "最后一句说完后，后排响起一阵欢呼。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-15",
+      "title": "The New Album",
+      "topic": "新专辑",
+      "picture": "广播室的玻璃窗后，主持人举着一张新专辑，扩音器里传出乐队的前奏，照片下写着说明。",
+      "paragraphs": [
+        [
+          [
+            "The radio would broadcast a new album that night.",
+            "电台那天晚上要广播一张新专辑。"
+          ],
+          [
+            "The album cover showed the same band.",
+            "专辑封面正是同一支乐队。"
+          ]
+        ],
+        [
+          [
+            "A caption under the photo gave the song names.",
+            "照片下的说明文字写出了歌名。"
+          ],
+          [
+            "Students sat in every seat to listen.",
+            "学生们坐满了每一个座位，听了起来。"
+          ]
+        ],
+        [
+          [
+            "A loudspeaker carried the first song down the hall.",
+            "扩音器把第一首歌传到了走廊里。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-16",
+      "title": "An Opera Night",
+      "topic": "歌剧之夜",
+      "picture": "剧院门口灯火明亮，孩子们拿着节目单走进去，封面上有歌剧演员的照片和一句说明。",
+      "paragraphs": [
+        [
+          [
+            "Mia's class went to the theatre for an opera.",
+            "米娅的班级去剧院看歌剧。"
+          ],
+          [
+            "The opera was long, but the songs were clear.",
+            "这部歌剧很长，但歌曲都很清晰。"
+          ]
+        ],
+        [
+          [
+            "A caption in the program explained the first scene.",
+            "节目单上的说明解释了第一场。"
+          ],
+          [
+            "People took their seats and grew still.",
+            "人们在座位上坐好，安静下来。"
+          ]
+        ],
+        [
+          [
+            "A cheer followed the famous song.",
+            "那首著名的歌曲结束后，响起一阵欢呼。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-17",
+      "title": "The Forum Broadcast",
+      "topic": "论坛广播",
+      "picture": "学校论坛的讲台上，学生代表对着扩音器讲话，后面的屏幕正在转播，乐队还在台侧等候排练。",
+      "paragraphs": [
+        [
+          [
+            "The school held a forum about music clubs.",
+            "学校举办了一场关于音乐社团的论坛。"
+          ],
+          [
+            "They chose to broadcast the forum to other classes.",
+            "他们决定把这场论坛广播给其他班级。"
+          ]
+        ],
+        [
+          [
+            "The band would rehearse after the talk.",
+            "乐队会在讲座之后排练。"
+          ],
+          [
+            "\"Please use the loudspeaker,\" the host said.",
+            "主持人说：“请使用扩音器。”"
+          ]
+        ],
+        [
+          [
+            "Two students acted a short dialogue about an album.",
+            "两名学生表演了一段关于一张专辑的短对话。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-18",
+      "title": "After the Rehearsal",
+      "topic": "排练之后",
+      "picture": "排练结束，乐队成员围坐在剧院过道里，有人翻看专辑，门上贴着明天论坛的说明。",
+      "paragraphs": [
+        [
+          [
+            "After they rehearsed, the band sat in the theatre aisle.",
+            "排练结束后，乐队坐在剧院过道里。"
+          ],
+          [
+            "Someone opened the album again.",
+            "有人又翻开了那张专辑。"
+          ]
+        ],
+        [
+          [
+            "\"Will the opera use this song?\" Mia asked.",
+            "米娅问：“这场歌剧会用上这首歌吗？”"
+          ],
+          [
+            "A small cheer answered her.",
+            "一小阵欢呼回答了她。"
+          ]
+        ],
+        [
+          [
+            "The teacher posted a caption on the door: \"Forum tomorrow.\"",
+            "老师在门上贴了一句说明：“明天有论坛。”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-19",
+      "title": "Seats for the Dialogue",
+      "topic": "对话的座位",
+      "picture": "教室里，两个学生坐在前排座位上练习对话，扩音器开得很低，黑板上写着论坛通知。",
+      "paragraphs": [
+        [
+          [
+            "Lin and Mia took the front seats for their dialogue.",
+            "林和米娅坐到前排座位上练习对话。"
+          ],
+          [
+            "They had to rehearse the lines once more.",
+            "他们还得再排练一遍台词。"
+          ]
+        ],
+        [
+          [
+            "The loudspeaker was on, but very low.",
+            "扩音器开着，但音量很低。"
+          ],
+          [
+            "The class would broadcast a short opera scene later.",
+            "这个班稍后还要广播一小段歌剧场面。"
+          ]
+        ],
+        [
+          [
+            "A cheer broke out when they finished.",
+            "他们结束后，响起一阵欢呼。"
+          ],
+          [
+            "\"See you at the forum,\" the teacher said.",
+            "老师说：“论坛上见。”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-20",
+      "title": "The Evening Broadcast",
+      "topic": "晚间广播",
+      "picture": "傍晚的校园广播站里，主持人播送剧院演出预告，桌上放着一张简短的节目说明。",
+      "paragraphs": [
+        [
+          [
+            "That evening came the last broadcast.",
+            "那天晚上迎来了最后一次广播。"
+          ],
+          [
+            "It invited families to the theatre.",
+            "它邀请家人们前往剧院。"
+          ]
+        ],
+        [
+          [
+            "The caption was short and easy to read.",
+            "那句说明很短，也很容易读。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-21",
+      "title": "The Attic Window",
+      "topic": "阁楼的窗户",
+      "picture": "老房子的阁楼里，阳光从窗户照进来，女孩用扫帚轻轻扫着地，墙角有一只插着干花的花瓶。",
+      "paragraphs": [
+        [
+          [
+            "Mia climbed to the attic with a broom.",
+            "米娅拿着扫帚爬上了阁楼。"
+          ],
+          [
+            "A vase stood in the corner, full of dry flowers.",
+            "墙角立着一只花瓶，里面插满了干花。"
+          ]
+        ],
+        [
+          [
+            "She found a purse under a box.",
+            "她在一只箱子下面发现了一个钱包。"
+          ],
+          [
+            "It was a pleasant morning.",
+            "那是一个令人愉快的早晨。"
+          ]
+        ],
+        [
+          [
+            "Smoke rose from the chimney outside.",
+            "外面的烟囱升起了烟。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-22",
+      "title": "A Parcel in the Backyard",
+      "topic": "后院里的包裹",
+      "picture": "后院的台阶上放着一个包裹，男孩把它抱起来，老烟囱在砖房后面升起。",
+      "paragraphs": [
+        [
+          [
+            "A parcel waited in the backyard.",
+            "后院里放着一个包裹。"
+          ],
+          [
+            "Lin carried the parcel inside.",
+            "林把包裹抱进了屋里。"
+          ]
+        ],
+        [
+          [
+            "He set it down near the chimney.",
+            "他把它放在烟囱附近。"
+          ],
+          [
+            "\"What a pleasant surprise,\" Grandma said.",
+            "奶奶说：“真是个令人愉快的惊喜。”"
+          ]
+        ],
+        [
+          [
+            "Mia put the broom away and came down from the attic.",
+            "米娅把扫帚收好，从阁楼上下来。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-23",
+      "title": "A Stitch in the Sleeve",
+      "topic": "袖子上的一针",
+      "picture": "窗边，奶奶把孩子的袖子翻过来，认真缝上一针，桌上放着打开的钱包。",
+      "paragraphs": [
+        [
+          [
+            "Grandma looked at the hole in Mia's sleeve.",
+            "奶奶看了看米娅袖子上的破洞。"
+          ],
+          [
+            "\"I will stitch it,\" she said.",
+            "她说：“我来缝上它。”"
+          ]
+        ],
+        [
+          [
+            "She tucked the extra cloth inside the sleeve.",
+            "她把多出来的布料塞进袖子里。"
+          ],
+          [
+            "A coin almost slid from the purse.",
+            "一枚硬币差点从钱包里滑出来。"
+          ]
+        ],
+        [
+          [
+            "The backyard was pleasant in the sun.",
+            "阳光下的后院让人觉得愉快。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-24",
+      "title": "Sliding the Box",
+      "topic": "把箱子滑过来",
+      "picture": "阁楼地板上，男孩把一只旧箱子轻轻滑到窗下，女孩用扫帚清出一块空地，花瓶被挪到安全的地方。",
+      "paragraphs": [
+        [
+          [
+            "Lin let the heavy box slide across the attic floor.",
+            "林让那只沉重的箱子从阁楼地板上滑过去。"
+          ],
+          [
+            "Mia used the broom to clear a space.",
+            "米娅用扫帚清出一块空地。"
+          ]
+        ],
+        [
+          [
+            "They moved the vase so it would not fall.",
+            "他们把花瓶挪开，免得它掉下去。"
+          ],
+          [
+            "Inside the box was a small parcel of buttons.",
+            "箱子里有一小包纽扣。"
+          ]
+        ],
+        [
+          [
+            "Grandma could stitch a new sleeve with them.",
+            "奶奶可以用它们缝一只新袖子。"
+          ],
+          [
+            "She tucked the needles into a cloth.",
+            "她把针塞进一块布里。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-25",
+      "title": "Smoke from the Chimney",
+      "topic": "烟囱里的烟",
+      "picture": "后院里，孩子抬头看屋顶的烟囱，台阶上的钱包往下滑，包裹还放在门边，花瓶摆在门口。",
+      "paragraphs": [
+        [
+          [
+            "Smoke came from the chimney in the backyard.",
+            "后院屋顶的烟囱里冒出了烟。"
+          ],
+          [
+            "Mia's purse slid off the step.",
+            "米娅的钱包从台阶上滑了下去。"
+          ]
+        ],
+        [
+          [
+            "Lin picked it up and tucked the money back.",
+            "林把它捡起来，把钱塞了回去。"
+          ],
+          [
+            "\"We still have a parcel to open,\" he said.",
+            "他说：“我们还有一个包裹要拆。”"
+          ]
+        ],
+        [
+          [
+            "The vase of flowers looked pleasant by the door.",
+            "门边那只插着花的花瓶看上去让人愉快。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-26",
+      "title": "One Last Stitch",
+      "topic": "最后一针",
+      "picture": "黄昏的阁楼窗下，奶奶缝完袖子的最后一针，扫帚靠在烟囱旁的墙边。",
+      "paragraphs": [
+        [
+          [
+            "Grandma made one last stitch in the sleeve.",
+            "奶奶在袖子上缝了最后一针。"
+          ],
+          [
+            "She checked every stitch before she smiled.",
+            "她检查了每一针，然后才笑了。"
+          ],
+          [
+            "\"The sleeve is strong now,\" she said.",
+            "她说：“这只袖子现在很结实了。”"
+          ]
+        ],
+        [
+          [
+            "Lin carried the broom back to the attic.",
+            "林把扫帚送回了阁楼。"
+          ],
+          [
+            "The chimney was cold at last.",
+            "烟囱终于冷了下来。"
+          ]
+        ],
+        [
+          [
+            "A small vase remained on the shelf.",
+            "架子上还留着一只小花瓶。"
+          ],
+          [
+            "The backyard grew dark.",
+            "后院暗了下来。"
+          ],
+          [
+            "The purse was safe in the drawer, and nothing else would slide tonight.",
+            "钱包安全地放在抽屉里，今晚不会再有东西滑下去了。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-27",
+      "title": "The Composition Chart",
+      "topic": "作文图表",
+      "picture": "教室黑板旁贴着一张图表，老师正在讲解作文，教室里很安静，办公室来的成年人站在门口。",
+      "paragraphs": [
+        [
+          [
+            "The teacher showed a chart before the composition class.",
+            "作文课前，老师出示了一张图表。"
+          ],
+          [
+            "\"Don't procrastinate,\" she said.",
+            "她说：“不要拖延。”"
+          ],
+          [
+            "\"Start your composition in this period.\"",
+            "“在这一节课里就开始写作文。”"
+          ]
+        ],
+        [
+          [
+            "A grown-up from the office came in with a message.",
+            "办公室来的一位成年人带着口信走了进来。"
+          ],
+          [
+            "The room was quiet while everyone wrote.",
+            "大家写字的时候，教室里很安静。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-28",
+      "title": "Don't Procrastinate",
+      "topic": "不要拖延",
+      "picture": "放学后的教室里，一个学生还坐在位子上赶作文，秘书站在门口，请他赶快。",
+      "paragraphs": [
+        [
+          [
+            "Jun liked to procrastinate after school.",
+            "军放学后总爱拖延。"
+          ],
+          [
+            "The secretary came and said, \"Please hurry.\"",
+            "秘书走过来，说：“请赶快。”"
+          ]
+        ],
+        [
+          [
+            "His composition was only a pattern of notes.",
+            "他的作文还只是一堆提纲式的笔记。"
+          ],
+          [
+            "\"It is not a small matter,\" the secretary said.",
+            "秘书说：“这可不是一件小事。”"
+          ]
+        ],
+        [
+          [
+            "He looked at the chart again and began to write.",
+            "他又看了看那张图表，开始写了起来。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-29",
+      "title": "The Secretary's Demand",
+      "topic": "秘书的要求",
+      "picture": "学校办公室里，秘书把一份图表放在桌上，礼貌而清楚地提出一项要求，一位成年人在旁边签字。",
+      "paragraphs": [
+        [
+          [
+            "The secretary made a clear demand: finish the chart today.",
+            "秘书提出一项明确的要求：今天完成这张图表。"
+          ],
+          [
+            "A grown-up signed the paper.",
+            "一位成年人在文件上签了字。"
+          ]
+        ],
+        [
+          [
+            "\"This will not take all of the period,\" she said.",
+            "她说：“这不会占用整整一节课。”"
+          ],
+          [
+            "Jun did not hurry at first.",
+            "军一开始并不着急。"
+          ]
+        ],
+        [
+          [
+            "The office was quiet except for a pen.",
+            "办公室里除了笔尖的声音以外，很安静。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-30",
+      "title": "A Pattern in the Plan",
+      "topic": "计划里的规律",
+      "picture": "课桌上摊着作文稿和一张画满规律的计划表，学生正在估计还要写多少行，黑板上写着新的要求。",
+      "paragraphs": [
+        [
+          [
+            "Mia tried to estimate how many lines she still needed.",
+            "米娅试着估计自己还需要写多少行。"
+          ],
+          [
+            "The pattern on her plan was simple.",
+            "她计划表上的规律很简单。"
+          ]
+        ],
+        [
+          [
+            "A demand on the wall said, \"No talking in this period.\"",
+            "墙上的一项要求写道：“本节课不许讲话。”"
+          ]
+        ],
+        [
+          [
+            "She did not procrastinate this time.",
+            "这一次她没有拖延。"
+          ],
+          [
+            "A grown-up walked by and nodded.",
+            "一位成年人走过去，点了点头。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-31",
+      "title": "Hurry, but Stay Quiet",
+      "topic": "快一点，但要安静",
+      "picture": "安静的走廊里，学生快步走向办公室，秘书正在门口等一份作文。",
+      "paragraphs": [
+        [
+          [
+            "\"Hurry, but stay quiet in the hall,\" the teacher said.",
+            "老师说：“赶快，但在走廊里要保持安静。”"
+          ],
+          [
+            "Lin brought his composition to the secretary.",
+            "林把他的作文交给了秘书。"
+          ]
+        ],
+        [
+          [
+            "\"Does the ending matter?\" he asked.",
+            "他问：“结尾要紧吗？”"
+          ],
+          [
+            "\"Yes, the ending and the pattern both matter,\" she said.",
+            "她说：“要紧，结尾和文章的格局都要紧。”"
+          ]
+        ],
+        [
+          [
+            "She would estimate the score later.",
+            "她稍后会估计分数。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-32",
+      "title": "The Quiet Period",
+      "topic": "安静的一节课",
+      "picture": "最后一节课，教室很安静，老师在图表上指出一个新的要求，一个成年人站在后排旁听。",
+      "paragraphs": [
+        [
+          [
+            "The last class was quiet.",
+            "最后一节课很安静。"
+          ],
+          [
+            "The teacher pointed to the chart and added one more demand.",
+            "老师指着图表，又加了一项要求。"
+          ],
+          [
+            "The demand was fair.",
+            "这项要求是公正的。"
+          ]
+        ],
+        [
+          [
+            "\"Estimate your time. Don't hurry so much that you make mistakes,\" she said.",
+            "她说：“估计好自己的时间。不要急着赶，以免出错。”"
+          ],
+          [
+            "A grown-up at the back took notes at once; he did not procrastinate.",
+            "后排的一位成年人立刻做笔记，他没有拖延。"
+          ]
+        ],
+        [
+          [
+            "\"Your ideas matter more than speed,\" the teacher said.",
+            "老师说：“你们的想法比速度更要紧。”"
+          ],
+          [
+            "It does not matter if the first draft is short.",
+            "初稿短一些，也没有关系。"
+          ],
+          [
+            "Mia changed the pattern of her outline and made a new estimate.",
+            "米娅改了提纲的格局，并做了新的估计。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-33",
+      "title": "A Ride Through Town",
+      "topic": "穿过镇子的一程",
+      "picture": "小镇街道上，少年骑自行车经过店铺，街口挂着旅游业的标志，摊主正把一小块蛋糕递给孩子。",
+      "paragraphs": [
+        [
+          [
+            "Lin went for a ride through the old town.",
+            "林骑车穿过古镇。"
+          ],
+          [
+            "Tourism was growing, and many signs were new.",
+            "旅游业正在发展，许多招牌都是新的。"
+          ]
+        ],
+        [
+          [
+            "A kind-hearted seller offered him a bite of cake.",
+            "一位好心的摊主请他咬一口蛋糕。"
+          ],
+          [
+            "He did not want a heavy stomach before the race.",
+            "赛跑之前，他不想让胃里太沉。"
+          ]
+        ],
+        [
+          [
+            "The bike began to shake on the stone road.",
+            "自行车在石子路上开始晃动。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-34",
+      "title": "The Rent and the Trade",
+      "topic": "租金和交换",
+      "picture": "街边小店里，店主和邻人商量租金，柜台上放着准备交换的明信片，架子上的纸张有些松动。",
+      "paragraphs": [
+        [
+          [
+            "A shop had to pay higher rent that month.",
+            "那家店那个月得付更高的租金。"
+          ],
+          [
+            "The owner hoped trade would be better in the tourism season.",
+            "店主希望在旅游旺季里生意能更好。"
+          ]
+        ],
+        [
+          [
+            "He would trade a box of postcards for help with a sign.",
+            "他愿意用一盒明信片，换别人帮他处理一块招牌。"
+          ],
+          [
+            "A kind-hearted neighbor agreed.",
+            "一位好心的邻居答应了。"
+          ]
+        ],
+        [
+          [
+            "\"Don't shake the shelf,\" he said.",
+            "他说：“别摇那个架子。”"
+          ],
+          [
+            "\"The paper may tear.\"",
+            "“纸可能会被撕破。”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-35",
+      "title": "The School Race",
+      "topic": "学校赛跑",
+      "picture": "校园跑道上，学生赛跑冲向终点，奖杯放在桌边，有人摇着小旗加油，获胜者眼里含着泪。",
+      "paragraphs": [
+        [
+          [
+            "The school race started at four.",
+            "学校的赛跑在四点开始。"
+          ],
+          [
+            "Lin's stomach felt tight, but he ran on.",
+            "林觉得胃里有些发紧，但他继续跑。"
+          ]
+        ],
+        [
+          [
+            "Mia began to shake a small flag.",
+            "米娅开始摇一面小旗。"
+          ],
+          [
+            "At the end he won a small trophy.",
+            "最后，他赢得了一座小奖杯。"
+          ]
+        ],
+        [
+          [
+            "A tear ran down his face, but he was smiling.",
+            "一滴眼泪顺着他的脸滑下来，但他在笑。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-36",
+      "title": "A Bite at the Stand",
+      "topic": "摊位上的一口",
+      "picture": "赛跑结束后，好心的摊主把食物递给孩子们，奖杯就放在旁边的桌上，游客在旁边观看。",
+      "paragraphs": [
+        [
+          [
+            "After the race, a kind-hearted woman gave them a bite of bread.",
+            "赛跑结束后，一位好心的妇女给了他们一口面包。"
+          ],
+          [
+            "\"Rent a table here next week,\" she joked.",
+            "她开玩笑说：“下周在这儿租一张桌子吧。”"
+          ]
+        ],
+        [
+          [
+            "Jun's stomach was finally calm.",
+            "军的胃终于平静下来。"
+          ],
+          [
+            "He set the trophy down and did not shake it.",
+            "他把奖杯放下，没有去摇它。"
+          ]
+        ],
+        [
+          [
+            "Tourism visitors stopped to watch.",
+            "一些游客停下来观看。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-37",
+      "title": "The Torn Ticket",
+      "topic": "撕破的票",
+      "picture": "公共汽车门口，一张车票被撕破了一角，男孩仍准备完成这趟短途乘车，包里装着准备拿去交换的旧玩具。",
+      "paragraphs": [
+        [
+          [
+            "Lin's ticket had a tear in the corner.",
+            "林的车票角上有一道撕裂。"
+          ],
+          [
+            "He still wanted a ride to the market.",
+            "他仍想乘车去市场。"
+          ]
+        ],
+        [
+          [
+            "There he would trade the old toy, not the trophy.",
+            "到了那里，他会拿旧玩具去交换，而不是那座奖杯。"
+          ],
+          [
+            "He took a bite of an apple on the way.",
+            "路上，他咬了一口苹果。"
+          ]
+        ],
+        [
+          [
+            "His stomach felt fine.",
+            "他的胃感觉很好。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-38",
+      "title": "The Trophy Shelf",
+      "topic": "奖杯架子",
+      "picture": "家中架子上放着一座小奖杯，窗外是旅游车驶过的街道，妈妈正在整理一张略微撕破的地图。",
+      "paragraphs": [
+        [
+          [
+            "They put the trophy on a high shelf.",
+            "他们把奖杯放在高架子上。"
+          ],
+          [
+            "\"Don't ride your bike too fast tomorrow,\" Mom said.",
+            "妈妈说：“明天骑车别太快。”"
+          ]
+        ],
+        [
+          [
+            "She was kind-hearted about the lost race at the last sports day.",
+            "对于上一次运动会里输掉的那场比赛，她很宽容。"
+          ],
+          [
+            "A tourism map had a tear, and she taped it.",
+            "一张旅游地图有一道撕裂，她用胶带补好了。"
+          ]
+        ],
+        [
+          [
+            "\"We may rent bikes, or we may trade them for a bus trip,\" she said.",
+            "她说：“我们可以租自行车，也可以把它们换成一次乘车出行。”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-39",
+      "title": "One More Ride",
+      "topic": "再骑一程",
+      "picture": "傍晚，孩子骑车经过出租自行车的小店，在门口停下来吃了一小口饼。",
+      "paragraphs": [
+        [
+          [
+            "Lin took one more ride before dinner.",
+            "晚饭前，林又骑了一程。"
+          ],
+          [
+            "He passed the shop that would rent bikes to visitors.",
+            "他经过那家会把自行车租给游客的小店。"
+          ]
+        ],
+        [
+          [
+            "At the gate he took a last bite of the cake.",
+            "到了门口，他咬了最后一口蛋糕。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-40",
+      "title": "The Vet by the Door",
+      "topic": "兽医和木板",
+      "picture": "兽医站门口，一块木板钉在墙下，医生蹲在木板旁，院子当中走来一只小狗，天边的预报说可能会下雨。",
+      "paragraphs": [
+        [
+          [
+            "The vet waited by a wooden board near the door.",
+            "兽医在门边的一块木板旁等候。"
+          ],
+          [
+            "\"Put the box below the board,\" she said.",
+            "她说：“把箱子放在木板下面。”"
+          ]
+        ],
+        [
+          [
+            "A dog stood in the middle of the yard and walked over.",
+            "一只狗站在院子中间，然后走了过来。"
+          ],
+          [
+            "The forecast said rain, so she moved the board inside.",
+            "天气预报说会下雨，于是她把木板搬进了屋里。"
+          ]
+        ],
+        [
+          [
+            "\"This is not a serious operation,\" the vet said.",
+            "兽医说：“这不是一次严重的手术。”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-41",
+      "title": "Below the Tomb",
+      "topic": "墓碑下方",
+      "picture": "博物馆庭院里，一座古老墓碑立在台阶上，讲解员指着墓碑下方的木板说明，天空出乎预报地十分晴朗。",
+      "paragraphs": [
+        [
+          [
+            "The class stood before an old tomb.",
+            "全班站在一座旧墓碑前。"
+          ],
+          [
+            "A board below the tomb explained the date.",
+            "墓碑下方的一块木板说明了年代。"
+          ]
+        ],
+        [
+          [
+            "In the middle of the text was a year from federal records.",
+            "文字中间有一个来自联邦记录的年份。"
+          ],
+          [
+            "The forecast had been wrong; the sky was clear.",
+            "预报错了，天空很晴朗。"
+          ]
+        ],
+        [
+          [
+            "The vet was not there; this was a history trip.",
+            "兽医不在场，这是一次历史参观。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-42",
+      "title": "The Institute's Software",
+      "topic": "学院里的软件",
+      "picture": "学院机房里，学生看着屏幕上的软件，窗外是正在建设的新楼，教师在介绍一项需要小心进行的操作。",
+      "paragraphs": [
+        [
+          [
+            "The institute bought new software for the lab.",
+            "学院为实验室买了新软件。"
+          ],
+          [
+            "Students tried to harness the software for a science project.",
+            "学生们试着利用这套软件做科学项目。"
+          ]
+        ],
+        [
+          [
+            "Outside, the construction of a new hall had begun.",
+            "外面，一座新大厅的建造已经开始。"
+          ],
+          [
+            "\"This operation must be careful,\" the teacher said.",
+            "老师说：“这项操作必须小心。”"
+          ]
+        ],
+        [
+          [
+            "The result would be significant if the numbers were right.",
+            "如果数字是对的，结果就会相当可观。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-43",
+      "title": "A Magnificent Present",
+      "topic": "一份华丽的礼物",
+      "picture": "学院大厅里，有人送上一份精美的礼物，礼盒完整未拆，墙上挂着壮丽的星际照片，外面的建造声暂时停了。",
+      "paragraphs": [
+        [
+          [
+            "The institute wanted to present a gift to the guests.",
+            "学院想向客人赠送一份礼物。"
+          ],
+          [
+            "It was a magnificent present in a whole, unbroken box.",
+            "那是一份华丽的礼物，装在一个完整未破的盒子里。"
+          ]
+        ],
+        [
+          [
+            "\"A zillion thanks,\" a child joked.",
+            "一个孩子开玩笑说：“多谢了无数次。”"
+          ],
+          [
+            "Photos of interstellar space hung on the wall.",
+            "墙上挂着星际空间的照片。"
+          ]
+        ],
+        [
+          [
+            "The construction noise stopped for the ceremony.",
+            "建造的噪音为这场仪式停了下来。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-44",
+      "title": "Lifelong Study",
+      "topic": "终身学习",
+      "picture": "图书馆长桌旁，老师对学生说学习是一辈子的事，桌上摊着数量统计表，全班都到齐了。",
+      "paragraphs": [
+        [
+          [
+            "\"Learning can be a lifelong task,\" the teacher said.",
+            "老师说：“学习可以是一项终身的任务。”"
+          ],
+          [
+            "She showed a quantitative table of reading hours.",
+            "她出示了一张阅读时数的数量统计表。"
+          ]
+        ],
+        [
+          [
+            "The numbers were significant, but not hard.",
+            "这些数字相当可观，但并不难懂。"
+          ],
+          [
+            "The whole class was present that day.",
+            "那天全班都出席了。"
+          ]
+        ],
+        [
+          [
+            "They hoped to harness these skills in later work.",
+            "他们希望在以后的学习里利用这些技能。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-45",
+      "title": "Federal Forecast",
+      "topic": "联邦预报",
+      "picture": "科学展览上，一块展板介绍联邦机构的星际天气预报，旁边的模型像一座小小的陵墓，屏幕上的软件画出数量图。",
+      "paragraphs": [
+        [
+          [
+            "A federal office made a forecast about space weather.",
+            "一个联邦机构发布了关于太空天气的预报。"
+          ],
+          [
+            "The topic was interstellar dust.",
+            "主题是星际尘埃。"
+          ]
+        ],
+        [
+          [
+            "A model looked like a small tomb, but it was only a cover for a machine.",
+            "一个模型看起来像一座小墓，但其实只是机器的罩子。"
+          ],
+          [
+            "\"We can harness this data,\" Lin said.",
+            "林说：“我们可以利用这些数据。”"
+          ]
+        ],
+        [
+          [
+            "The software drew a quantitative picture of the risk.",
+            "软件画出了风险的数量图。"
+          ],
+          [
+            "It looked significant and a little magnificent.",
+            "它看上去既重要，又有一点壮丽。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-46",
+      "title": "The Whole Construction",
+      "topic": "整项工程",
+      "picture": "建筑工地的围栏外，学生们查看整栋楼的建造进度，木板堆在支架下方，院子当中的告示牌展示着平面图。",
+      "paragraphs": [
+        [
+          [
+            "The whole construction would take a year.",
+            "整项建造工程将耗时一年。"
+          ],
+          [
+            "Boards were stacked below the frame.",
+            "木板堆在支架下方。"
+          ]
+        ],
+        [
+          [
+            "The institute would move in after the last operation of the crane.",
+            "等起重机完成最后一次操作后，学院就会搬进去。"
+          ],
+          [
+            "In the middle of the yard, a sign presented the plan.",
+            "在院子中间，一块牌子展示着平面图。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-47",
+      "title": "A Zillion Stars",
+      "topic": "无数星星",
+      "picture": "夜里，学院屋顶上，学生们抬头看壮丽的星空，有人说星星多得数不清，预报说今夜晴朗。",
+      "paragraphs": [
+        [
+          [
+            "The night sky was magnificent.",
+            "夜空十分壮丽。"
+          ],
+          [
+            "\"There are a zillion stars,\" Mia said.",
+            "米娅说：“有无数颗星星。”"
+          ]
+        ],
+        [
+          [
+            "Some of them were in interstellar space, far from us.",
+            "其中一些位于离我们很远的星际空间。"
+          ],
+          [
+            "It was a lifelong dream for Jun to study them.",
+            "研究它们，是军的一个终身梦想。"
+          ]
+        ],
+        [
+          [
+            "The forecast promised a clear night, and the whole sky was open.",
+            "预报说今夜晴朗，整片天空都敞开着。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-48",
+      "title": "The Vet's Operation",
+      "topic": "兽医的手术",
+      "picture": "明亮的诊疗室里，兽医准备一个小手术，木板床铺在窗户下方，一只狗躺在床的中间。",
+      "paragraphs": [
+        [
+          [
+            "The vet began a small operation on the dog.",
+            "兽医开始给那只狗做一次小手术。"
+          ],
+          [
+            "The dog lay in the middle of a board bed, just below the window.",
+            "狗躺在木板床的中间，就在窗户下方。"
+          ]
+        ],
+        [
+          [
+            "\"He will walk tomorrow,\" she said.",
+            "她说：“它明天就能走路了。”"
+          ],
+          [
+            "\"This kind of care can be lifelong for a pet owner.\"",
+            "“对宠物主人来说，这样的照料可以是一辈子的。”"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-49",
+      "title": "A Federal Visit",
+      "topic": "联邦机构的参观",
+      "picture": "联邦办公楼的展览厅里，学生们看一块关于星际研究的展板，角落里摆着一座墓碑拓片，软件屏幕上闪着数字。",
+      "paragraphs": [
+        [
+          [
+            "A federal guide met them at the door.",
+            "一位联邦向导在门口迎接他们。"
+          ],
+          [
+            "She talked about interstellar research in simple words.",
+            "她用简单的话介绍星际研究。"
+          ]
+        ],
+        [
+          [
+            "A copy of an old tomb stood in the corner.",
+            "角落里立着一座旧墓碑的复制品。"
+          ],
+          [
+            "The software on the screen showed a quantitative report.",
+            "屏幕上的软件显示出一份数量报告。"
+          ]
+        ],
+        [
+          [
+            "\"These facts are significant,\" the guide said.",
+            "向导说：“这些事实很重要。”"
+          ],
+          [
+            "Lin felt he had a zillion new questions.",
+            "林觉得自己一下子有了无数个新问题。"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "review-2026-11-30-50",
+      "title": "Leaving by Boat",
+      "topic": "参观之后上船",
+      "picture": "湖边码头上，学生们走上一块跳板，准备乘船离开学院附近的展览，兽医站的木牌留在岸上的路尽头。",
+      "paragraphs": [
+        [
+          [
+            "After the visit they boarded a small boat.",
+            "参观结束后，他们走上一条小船。"
+          ],
+          [
+            "The construction site was still visible from the water.",
+            "从水上仍能看见那个建造工地。"
+          ]
+        ],
+        [
+          [
+            "A sign for the vet clinic stood at the end of the path.",
+            "小路尽头立着兽医诊所的招牌。"
+          ],
+          [
+            "Mia kept a small present from the institute in her bag.",
+            "米娅把学院给的一份小礼物放在包里。"
+          ]
+        ],
+        [
+          [
+            "The magnificent hall shone behind them as the boat left.",
+            "船离开时，那座华丽的大厅在他们身后发着光。"
+          ]
+        ]
+      ]
+    }
+  ]
+}
