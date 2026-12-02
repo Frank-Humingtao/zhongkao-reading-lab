@@ -11,6 +11,11 @@
     {"id": "review-2026-11-26", "kind": "review"},
     {"id": "review-2026-11-28", "kind": "review"},
     {"id": "review-2026-11-30", "kind": "review"},
-    {"id": "review-2026-12-02", "kind": "review"}
+    {"id": "review-2026-12-02", "kind": "review"},
+    {"id": "placement-03", "kind": "placement", "number": "03"},
+    {"id": "placement-04", "kind": "placement", "number": "04"},
+    {"id": "placement-05", "kind": "placement", "number": "05"},
+    {"id": "placement-06", "kind": "placement", "number": "06"},
+    {"id": "placement-07", "kind": "placement", "number": "07"}
   ]
 }
