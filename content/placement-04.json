@@ -925,6 +925,7 @@
       "id": "placement-04-01",
       "title": "A Busy Day at the Rural Clinic",
       "topic": "乡村诊所忙碌的一天",
+      "picture": "乡村诊所门口，一辆救护车停在右侧，医护人员扶着扭伤脚踝的徒步者走向诊室。",
       "paragraphs": [
         [
           ["A group of doctors held a fruitful meeting that became a success for rural care, though one nurse was absent.", "一群医生召开了一场卓有成效的会议，尽管有一名护士缺席，会议依然为乡村医疗带来了实实在在的成果。"],
@@ -938,6 +939,7 @@
       "id": "placement-04-02",
       "title": "First Aid by the Shore",
       "topic": "海边急救",
+      "picture": "开阔的沙滩上，一位急救员蹲在摔倒的跑者身边，轻轻把绷带缠在他的膝盖上。",
       "paragraphs": [
         [
           ["Jogging on the sands along the broad coast, a lucky runner fell, bruising a bone as his knee began to bleed.", "在开阔的海岸沙滩上慢跑时，一位幸运的跑者不慎摔倒，撞伤了骨头，膝盖也开始流血。"],
@@ -950,6 +952,7 @@
       "id": "placement-04-03",
       "title": "Warmth in the Waiting Hall",
       "topic": "候诊厅里的暖意",
+      "picture": "寒冷的日子里，候诊大厅两侧坐着患者，一位医生俯身和拄拐杖的老人交谈。",
       "paragraphs": [
         [
           ["Inside the neighborhood clinic, patients sat on the two sides of the hall during a cold week—some with a cough or minor cut, others recovering from cancer with a crutch.", "寒意袭人的一周里，社区诊所的大厅两侧坐着不少患者——有的只是咳嗽或轻微割伤，有的则是拄着拐杖的癌症康复者。"],
@@ -962,6 +965,7 @@
       "id": "placement-04-04",
       "title": "Everyday Preventive Care",
       "topic": "日常预防保健",
+      "picture": "社区中心的诊室里，牙医指着画有糙米和蔬菜的图卡，向来看诊的居民讲解。",
       "paragraphs": [
         [
           ["At our community center, a number of disabled and deaf residents visit two specialists each month.", "在我们社区中心，不少残障和失聪居民每个月都会来看两位专科医生。"],
@@ -974,6 +978,7 @@
       "id": "placement-04-05",
       "title": "The Simple Habit of Rest",
       "topic": "好好休息的朴素习惯",
+      "picture": "克莱尔疲惫地坐在堆着信件的桌旁，室友递来一杯水，劝她服药后早点休息。",
       "paragraphs": [
         [
           ["The other day, Claire, who goes in for evening jogging, felt exhausted with a slight fever and bumped her elbow while sorting mail.", "前几天，热衷夜跑的克莱尔发了点低烧，觉得精疲力竭，整理信件时还不小心撞到了手肘。"],
@@ -987,6 +992,7 @@
       "id": "placement-04-06",
       "title": "Choosing Health Over a Trip",
       "topic": "放弃旅行，守住健康",
+      "picture": "出游前得了流感的利奥在新布置的房间里靠着枕头休息，床边放着水杯。",
       "paragraphs": [
         [
           ["Before a weekend trip to a place of interest, Leo caught the flu.", "就在周末去名胜古迹游玩之前，利奥得了流感。"],
@@ -1000,6 +1006,7 @@
       "id": "placement-04-07",
       "title": "Finding Faith in Recovery",
       "topic": "重拾康复的信心",
+      "picture": "陈叔叔膝盖受伤后坐在病床上，朋友一边给他盖上毛茸茸的毯子，一边把鲜花放到床边。",
       "paragraphs": [
         [
           ["After injuring his knee, Uncle Chen felt ill and irritable, fearing the injury might leave him lame.", "膝盖受伤后，陈叔叔身体不适，脾气也变得急躁，担心这次伤病会让自己落下残疾。"],
@@ -1012,6 +1019,7 @@
       "id": "placement-04-08",
       "title": "Early Morning Shift",
       "topic": "清晨的值班",
+      "picture": "清晨天刚亮，护士玛雅在手术前的病房里逐项核对护理记录，患者家属在床旁听她解释。",
       "paragraphs": [
         [
           ["When Maya's alarm went off at five, the nurse refused to oversleep before a lung operation.", "凌晨五点闹钟响起，护士玛雅绝不允许自己在一台肺部手术前睡过头。"],
@@ -1025,6 +1033,7 @@
       "id": "placement-04-09",
       "title": "A Gentle Recovery",
       "topic": "温和的休养",
+      "picture": "诊室里，怀孕的萨拉伸出手腕，医生为她号脉，一位男护士陪在旁边。",
       "paragraphs": [
         [
           ["A male nurse accompanied Sarah, a pregnant patient feeling sick after a minor kitchen burn left a faint scar on her wrist.", "一位男护士陪着孕妇萨拉来看诊——她在厨房轻微烫伤，手腕留下一道浅疤，人也有些不舒服。"],
@@ -1037,6 +1046,7 @@
       "id": "placement-04-10",
       "title": "Slowing Down by the Lake",
       "topic": "湖畔放慢脚步",
+      "picture": "诺拉坐在人工湖岸边的树荫下，握着大水壶，安静地看着水面。",
       "paragraphs": [
         [
           ["After spending a total of five hours by a man-made lake, Nora got a mild sunburn, felt sleepy, and developed a sneeze and stomachache.", "在人工湖边待了整整五个小时后，诺拉轻微晒伤，困倦不已，还打起了喷嚏、犯了胃痛。"],
@@ -1050,6 +1060,7 @@
       "id": "placement-04-11",
       "title": "Not Putting Health Off",
       "topic": "不再拖延看病",
+      "picture": "诊室里，大卫坐在检查椅上张开嘴，医生举着检查灯查看他的舌头。",
       "paragraphs": [
         [
           ["Waking with a sore throat and a toothache from a cracked tooth, David felt his temperature go up as symptoms appeared one after another.", "醒来时喉咙发痛，一颗开裂的牙齿又引发了牙痛，大卫感到体温不断升高，各种症状接连出现。"],
@@ -1063,6 +1074,7 @@
       "id": "placement-04-12",
       "title": "Notes from a Busy Ward",
       "topic": "忙碌病房里的手记",
+      "picture": "忙碌的病房里，林医生在桌边整理笔记，一位护士端来一壶热茶。",
       "paragraphs": [
         [
           ["After working as a vet for one and a half years, Dr. Lin moved to a busy hospital ward studying a virus threatening mankind.", "当了一年半兽医后，林医生转入一家忙碌的医院病房，研究一种威胁人类的病毒。"],
@@ -1075,6 +1087,7 @@
       "id": "placement-04-13",
       "title": "Learning to Listen in Ward Four",
       "topic": "四号病房里的转变",
+      "picture": "四号病房里，一位护士仔细为陈叔叔缠好纱布，林医生在一旁翻阅血库名录。",
       "paragraphs": [
         [
           ["After a year and a half beyond the sea, Uncle Chen was in poor health and was blind in one eye.", "在海外待了一年半后，陈叔叔身体状况很差，而且一只眼睛失明了。"],
@@ -1088,6 +1101,7 @@
       "id": "placement-04-14",
       "title": "A Calm Winter Checkup",
       "topic": "冬日诊室里的安稳一觉",
+      "picture": "吴爷爷围着鲜艳的围巾坐在诊室里，医生低头看体温记录，轻声安慰他。",
       "paragraphs": [
         [
           ["In winter, many elders catch a cold; some die from complications or die of flu.", "冬天里，许多老人都会感冒，有些人甚至会死于并发症或重感冒。"],
@@ -1102,6 +1116,7 @@
       "id": "placement-04-15",
       "title": "Stepping Forward Again",
       "topic": "重新迈出脚步",
+      "picture": "在医院康复室里，赵先生扶着训练用的双杠向前迈一步，窗外大雨打湿了落叶。",
       "paragraphs": [
         [
           ["According to his general doctor, Mr. Zhao suffered from a leg disability and arrived in the hospital in pain and out of breath.", "据全科医生介绍，赵先生患有腿部残障，来医院时浑身疼痛、气喘吁吁。"],
@@ -1115,6 +1130,7 @@
       "id": "placement-04-16",
       "title": "The Art of Subtraction",
       "topic": "学会给生活做减法",
+      "picture": "三月的一天，李先生暂时放下工作，在桌边把药粉倒进水杯，准备好好休息。",
       "paragraphs": [
         [
           ["Eager to grow rich, Li saw both wealth and health are not easy to keep when you turn a blind eye to fatigue and turn a deaf ear to advice.", "一心想致富的李先生渐渐明白，如果对疲惫视而不见、对忠告充耳不闻，财富和健康两者很难兼得。"],
@@ -1128,6 +1144,7 @@
       "id": "placement-04-17",
       "title": "Breakfast by the Diner Window",
       "topic": "餐馆窗边的早餐",
+      "picture": "餐馆窗边挂着一只鸟笼，服务员端来酥脆的培根和烤苹果派，爷爷和孩子坐在桌旁。",
       "paragraphs": [
         [
           ["Beside a songbird's cage by the diner window, an attendant served crisp bacon and baked apple pie, lifting both of our appetites.", "在餐馆窗边的鸟笼旁，服务员端来酥脆的培根和烤苹果派，勾起了我们俩的食欲。"],
@@ -1140,6 +1157,7 @@
       "id": "placement-04-18",
       "title": "The Recipe Handed Down",
       "topic": "代代相传的老方子",
+      "picture": "奶奶的小店里，锅里炖着红烧牛肉，小涛戴着厨房口罩，和奶奶一起看做豆腐的旧食谱。",
       "paragraphs": [
         [
           ["There used to be a corner bakery across from Grandma's shop, where she boiled soy beans into soft bean curd and dried beancurd beside braised beef.", "奶奶的小店对面过去有家街角面包房，奶奶常在店里把黄豆煮成嫩豆腐和豆皮，旁边还炖着红烧牛肉。"],
@@ -1152,6 +1170,7 @@
       "id": "placement-04-19",
       "title": "A Calm Brunch Shift",
       "topic": "从容应对早午餐高峰",
+      "picture": "食堂的早午餐自助台上摆着热包子和泡菜，小林在一旁跟主厨商量怎样减少浪费。",
       "paragraphs": [
         [
           ["After handing in her cost calculation, Lin headed to the cafeteria for breakfast—or rather, a late brunch buffet with steamed buns and pickled cabbage.", "交完成本核算表后，小林去自助餐厅吃早餐——更准确地说，是一顿配有热包子与泡菜的迟来早午餐自助。"],
@@ -1164,6 +1183,7 @@
       "id": "placement-04-20",
       "title": "A Lesson in Patience",
       "topic": "食堂庆典上的一课",
+      "picture": "庆祝晚宴上，一块烤酥皮碎在盘子里，吴师傅笑着摆摆手，桌上摆着胡萝卜汤和蛋糕。",
       "paragraphs": [
         [
           ["At the canteen celebration, Chef Wu—a culinary master we all think highly of—acted the part of host, handing out carrot soup, cheese, and cake, while adults sipped champagne and kids shared candy and cereal bars.", "在食堂的庆祝晚宴上，大家都十分敬重的烹饪大师吴师傅担任主持人，分发胡萝卜汤、奶酪和蛋糕，大人们轻啜香槟，孩子们分享糖果和谷物棒。"],
@@ -1176,6 +1196,7 @@
       "id": "placement-04-21",
       "title": "Warmth After a Rainy Harvest",
       "topic": "阴雨秋收后的温暖厨房",
+      "picture": "雨后农场的厨房里，爸爸把干净筷子递给孩子，台面上摆着烤鸡、薯条和摊开的菜谱。",
       "paragraphs": [
         [
           ["On our five-acre family farm, Dad stayed calm despite a disappointing autumn harvest.", "在我们五英亩的家庭农场里，尽管秋收令人失望，爸爸依然保持着平静。"],
@@ -1188,6 +1209,7 @@
       "id": "placement-04-22",
       "title": "Grandma's Clay Pot",
       "topic": "外婆留下的砂锅",
+      "picture": "小巷边的厨房里，女孩掀开旧砂锅的锅盖，锅里冒出热气，旁边摆着甜玉米。",
       "paragraphs": [
         [
           ["Across the lane, a young girl came home early to cook a delicious dinner of local cuisine, preparing sweet corn and a warm stew dish.", "小巷对面，一个女孩早早回到家，打算做一顿美味的地方风味晚餐，备好了甜玉米和一道热炖菜。"],
@@ -1200,6 +1222,7 @@
       "id": "placement-04-23",
       "title": "Zero-Waste Kitchen Evening",
       "topic": "零浪费厨房之夜",
+      "picture": "社区厨房里，方大厨把热锅移到幼童够不到的台面深处，桌上摆着刚包好的鱼肉鸡蛋饺子。",
       "paragraphs": [
         [
           ["Leading a local food-saving campaign, Chef Fang had a great effect on us; we think of her as a true guide.", "发起社区节粮行动的方大厨对我们影响深远，大家都把她当作真正的引路人。"],
@@ -1212,6 +1235,7 @@
       "id": "placement-04-24",
       "title": "Rain Over the May Picnic",
       "topic": "五月野餐里的一场阵雨",
+      "picture": "五月的阵雨打在露台遮阳棚上，爷爷在棚下摆好烤甜椒、蒜香蘑菇和新鲜葡萄。",
       "paragraphs": [
         [
           ["In May, a sudden rain shower broke out during our patio picnic, yet it didn't discourage Grandpa.", "五月里，我们在露台野餐时突然下起阵雨，但这丝毫没有让爷爷气馁。"],
@@ -1225,6 +1249,7 @@
       "id": "placement-04-25",
       "title": "A Simple Lunch After the Hike",
       "topic": "徒步后的清淡午餐",
+      "picture": "徒步后，爸爸在阳光照进来的小餐馆里吃蜂蜜燕麦粥，孩子举着一份冰淇淋。",
       "paragraphs": [
         [
           ["After an active hike, hunger hit us so hard that we cancelled our museum stop—everyone was simply too hungry.", "一场活力满满的徒步后，饥饿感袭来，大家实在太饿了，只好取消了博物馆行程。"],
@@ -1237,6 +1262,7 @@
       "id": "placement-04-26",
       "title": "Lemonade in the Afternoon Kitchen",
       "topic": "午后厨房里的柠檬水",
+      "picture": "园艺结束后，妈妈在厨房歇脚，孩子给她端来鲜榨柠檬水和涂了莓果酱的吐司。",
       "paragraphs": [
         [
           ["After our morning gardening activity, Mom stepped into the kitchen to have a rest.", "上午的园艺活动结束后，妈妈走进厨房歇了口气。"],
@@ -1250,6 +1276,7 @@
       "id": "placement-04-27",
       "title": "Lunch at Lin's Café",
       "topic": "林的小馆午餐记",
+      "picture": "林在小餐馆里切新鲜面包，窗边摆着甜瓜、烤瓜子和系着棒棒糖的外带纸袋。",
       "paragraphs": [
         [
           ["\"Have a seat,\" Lin smiled at lunch in her café.", "“请坐，”林在她的小馆里微笑着招呼我吃午饭。"],
@@ -1264,6 +1291,7 @@
       "id": "placement-04-28",
       "title": "A Lesson in the Kitchen",
       "topic": "厨房里的教诲",
+      "picture": "厨房里，明大厨一边叠餐巾一边听师父叮嘱，案台上摆着洋葱煎蛋卷、烤羊肉和月饼。",
       "paragraphs": [
         [
           ["Chef Ming prepared dinner for guests across the globe: an onion omelette with warm milk, roast mutton with mustard, and moon cakes.", "明大厨为来自世界各地的客人准备了晚餐：配热牛奶的洋葱煎蛋卷、蘸芥末的烤羊肉，还有月饼。"],
@@ -1276,6 +1304,7 @@
       "id": "placement-04-29",
       "title": "Remembering Grandpa",
       "topic": "怀念爷爷的野餐",
+      "picture": "雨过天晴，家人在野餐篮旁摆出温热的煎饼和桃梨派，孩子双手捧着爷爷的旧围裙。",
       "paragraphs": [
         [
           ["After Grandpa passed away, Mom had a talk with me and advised that we hold a family picnic to remember him.", "爷爷去世后，妈妈找我谈了谈，建议我们举办一次家庭野餐来怀念他。"],
@@ -1289,6 +1318,7 @@
       "id": "placement-04-30",
       "title": "Reopening the Family Pub",
       "topic": "家族小酒馆重张",
+      "picture": "重新开业前，梅姨在柜台旁看着家人给猪肉土豆粥和烤菠萝摆盘，小碗里盛着爆米花。",
       "paragraphs": [
         [
           ["Before our family pub reopened, Aunt Mei had a word with me and advised that we should keep the pork and potato porridge recipe passed down for decades.", "在我们家族小酒馆重新开业前，梅姨找我聊了几句，建议我们保留传承了几十年的猪肉土豆粥食谱。"],
@@ -1302,6 +1332,7 @@
       "id": "placement-04-31",
       "title": "Dad's Neighborhood Restaurant",
       "topic": "爸爸的街角小馆",
+      "picture": "街角的小餐馆里，爸爸在案板上切烤鸡，孩子在一旁用固体胶把菜单贴进展示板。",
       "paragraphs": [
         [
           ["Running a small restaurant brought up many lessons for Dad, who hoped to pass on his craft.", "经营一家街角小餐馆让爸爸学到了许多经验，他也希望能把手艺传下去。"],
@@ -1315,6 +1346,7 @@
       "id": "placement-04-32",
       "title": "Finding Rhythm at the Snackbar",
       "topic": "小吃部里的成长",
+      "picture": "校园小吃部里，利奥用勺子搅拌意面酱汁，学生在窗口排队买零食和饮料。",
       "paragraphs": [
         [
           ["At the campus snackbar, Leo first had difficulty cooking spaghetti and sausages quickly when students pressed in for a snack and soft drink.", "在校园小吃部，每当学生们挤进来买零食和软饮料时，利奥起初很难迅速做好意面和香肠。"],
@@ -1328,6 +1360,7 @@
       "id": "placement-04-33",
       "title": "Back to Uncle Chen's Diner",
       "topic": "重返陈叔的小餐馆",
+      "picture": "陈叔叔在重建的小餐馆里端上牛排和烤鱿鱼，一位老顾客坐在桌边，盘旁还有一小勺草莓酱。",
       "paragraphs": [
         [
           ["Last month, fire nearly burned Uncle Chen's diner to the ground, bringing heavy pressure.", "上个月，一场大火差点把陈叔的小餐馆夷为平地，给他带来了沉重压力。"],
@@ -1342,6 +1375,7 @@
       "id": "placement-04-34",
       "title": "A Warm Family Dinner",
       "topic": "一顿温暖的家宴",
+      "picture": "远道而来的亲戚刚刚进门，妈妈围着干净的围裙倒茶，餐桌上摆着金黄的烤火鸡和番茄汤。",
       "paragraphs": [
         [
           ["To tell the truth, hosting distant relatives made Mom nervous; she feared a cooking catastrophe might even burn down the kitchen.", "说实话，招待远道而来的亲戚让妈妈有些紧张；她担心做饭出大岔子，甚至把厨房烧了。"],
@@ -1355,6 +1389,7 @@
       "id": "placement-04-35",
       "title": "Quiet Care at the Table",
       "topic": "餐桌旁的细心照料",
+      "picture": "一位老太太散步后走进餐馆，女服务员俯身替她调低椅子，桌上放着一碗热汤。",
       "paragraphs": [
         [
           ["Our waiter and waitress have the habit of checking fresh goods daily, noting the distinction between crisp vegetables, sweet watermelon, and whole wheat bread.", "我们的男服务员和女服务员习惯每天检查新鲜食材，仔细分辨爽脆蔬菜、甜西瓜和全麦面包的品质。"],
@@ -1368,6 +1403,7 @@
       "id": "placement-04-36",
       "title": "Updating the Café Menu",
       "topic": "菜单调整记",
+      "picture": "早餐桌上摆着酸奶和一条面包，爸爸拿着菜单草稿，和家人一起讨论怎样排列菜品。",
       "paragraphs": [
         [
           ["While we were at breakfast with yogurt and a loaf of bread, Dad burst in with a pretty menu draft.", "当我们正吃着酸奶和一条面包当早餐时，爸爸拿着一份漂亮的菜单草稿冲了进来。"],
@@ -1381,6 +1417,7 @@
       "id": "placement-04-37",
       "title": "Better Meals in the Dining Hall",
       "topic": "食堂里的悄悄变化",
+      "picture": "学校食堂的晚餐桌边，山姆吃完两碗炖菜，同学端着茶杯笑起来。",
       "paragraphs": [
         [
           ["Our school administration paid much attention to feedback, as too many students felt distress when produce went bad before serving.", "学校管理部门十分重视反馈，因为太多学生曾因食材上桌前变质而苦恼。"],
@@ -1395,6 +1432,7 @@
       "id": "placement-04-38",
       "title": "Calm Amid a Flight Delay",
       "topic": "航班延误中的善意",
+      "picture": "航班延误的候机大厅里，柜台工作人员帮一位着急的老太太改签，其他员工在旁边分发饮用水。",
       "paragraphs": [
         [
           ["At the busy airport, a minor runway accident delayed our airline's airplane and airmail cargo.", "在繁忙的机场，一起轻微的跑道事故延误了我们航空公司的客机和航空邮件货运。"],
@@ -1408,6 +1446,7 @@
       "id": "placement-04-39",
       "title": "The Lost Suitcase at the Pier",
       "topic": "码头寻箱记",
+      "picture": "码头上，船员在成排的行李中找到一个贴着标签的箱子，焦急的旅客伸手接过。",
       "paragraphs": [
         [
           ["Before my arrival at the pier to board the boat, I rode my bicycle down a narrow alley with caution, squeezing the brake to avoid disturbing a grain vendor.", "在抵达码头登船前，我小心地骑自行车穿过一条窄巷，轻捏刹车以免打扰路边卖粮食的摊贩。"],
@@ -1420,6 +1459,7 @@
       "id": "placement-04-40",
       "title": "Helping a Traveler at the Station",
       "topic": "车站指路小记",
+      "picture": "石桥旁的车站里，一位旅客手里拿着指南针，另一人和站在车厢旁的乘务员一起帮他确认路线。",
       "paragraphs": [
         [
           ["Waiting at the bus stop near the stone bridge, I met a lost traveler by chance holding a compass.", "在石桥旁的公交站等车时，我偶然遇到一位拿着指南针的迷路旅客。"],
@@ -1433,6 +1473,7 @@
       "id": "placement-04-41",
       "title": "Morning Commute Across the City",
       "topic": "清晨跨城通勤路",
+      "picture": "清晨的城市路口，一位骑行者在红灯前耐心停下，双层巴士在斑马线旁接小学生。",
       "paragraphs": [
         [
           ["Every morning, I cycle past the busy crossroads and crossing, watching a double decker bus stop for primary school kids.", "每天清晨，我骑车经过繁忙的十字路口和人行横道，看着双层巴士停下来接小学生。"],
@@ -1446,6 +1487,7 @@
       "id": "placement-04-42",
       "title": "A Sensible Storm Delay",
       "topic": "暴风雨后的明智停留",
+      "picture": "风雨中的海港小镇，旅客们在博物馆里看展，友善的工作人员站在展品旁讲解。",
       "paragraphs": [
         [
           ["After our flight landed, the freeway was a mess, leaving us low on fuel along the highway near the harbour.", "航班降落后，高速公路上一片混乱，车子开到海港附近的公路时已快没油了。"],
@@ -1459,6 +1501,7 @@
       "id": "placement-04-43",
       "title": "Detour to the Mountain Inn",
       "topic": "绕道前往山间客栈",
+      "picture": "灰蒙蒙的山路上，卡车堵住去路，利奥拿着折叠地图和同伴走向路旁停着的小巴。",
       "paragraphs": [
         [
           ["On a gray morning at five degrees centigrade, Leo agreed with my idea to print a map and divide our journey.", "在一个气温只有五摄氏度的灰蒙蒙的早晨，利奥赞同我的主意，打印了地图并把行程分成两段。"],
@@ -1471,6 +1514,7 @@
       "id": "placement-04-44",
       "title": "Careful Riding Across the Border",
       "topic": "谨慎稳妥的跨境骑行",
+      "picture": "跨境出发前，一位骑手站在停车场的摩托车旁检查护照，戴头盔的旅伴在后座等他。",
       "paragraphs": [
         [
           ["Before my cross-border motorcycle trip, my sister—who holds a position in the travel division—gave me great advice: never ride by yourself without a backup navigation method.", "跨境骑摩托车出行前，在旅游部门任职的姐姐给了我很好的建议：没有备用导航方法时，千万别独自上路。"],
@@ -1483,6 +1527,7 @@
       "id": "placement-04-45",
       "title": "Mid-Autumn Sail at the Port",
       "topic": "港口的中秋夜航",
+      "picture": "中秋傍晚，退休飞行员叔叔领着家人走向安静的码头，一艘准备夜航的小船泊在水边。",
       "paragraphs": [
         [
           ["Because everyone adores the central port during midautumn, we bought petrol ahead of time and drove down the road past the roundabout, watching carefully for pedestrians.", "因为中秋节期间人人都喜爱中心港口，我们提前加满汽油，开车沿着大路经过环岛，一路留心避让行人。"],
@@ -1496,6 +1541,7 @@
       "id": "placement-04-46",
       "title": "A Smooth Coastal Weekend",
       "topic": "顺畅惬意的海滨周末",
+      "picture": "清晨，旅客拉着行李箱站在车站外的人行道上，一辆绿色摆渡车正朝他们驶来。",
       "paragraphs": [
         [
           ["We planned to take a morning sailing trip on a coastal ship, aiming at reaching the old centre by midday.", "我们计划上午乘沿海客船出海航行，争取中午前抵达老城中心。"],
@@ -1508,6 +1554,7 @@
       "id": "placement-04-47",
       "title": "Walking Through a Tour Delay",
       "topic": "旅途延误中的步行惊喜",
+      "picture": "海滨小镇的导游带着旅行团步行走过咖啡馆，阴天的街道尽头是海湾。",
       "paragraphs": [
         [
           ["In our coastal town, tourism is the dominant industry and plays a part in daily life.", "在我们这座海滨小镇，旅游业是支柱产业，融入了每个人的日常生活。"],
@@ -1521,6 +1568,7 @@
       "id": "placement-04-48",
       "title": "Midnight Commute Home",
       "topic": "午夜归途",
+      "picture": "午夜街灯下，一辆爆胎的送货卡车停在路边，刚下班的乘客拎着工具袋等无轨电车。",
       "paragraphs": [
         [
           ["By midnight, the kitchen grout was finally done, and I had to travel home using all kinds of vehicles—first the underground, then a tram, and finally a trolleybus.", "到了午夜，厨房瓷砖填缝终于完工，我得换乘各种交通工具回家——先坐地铁，再转有轨电车，最后坐无轨电车。"],
@@ -1533,6 +1581,7 @@
       "id": "placement-04-49",
       "title": "A Close Call Before Boarding",
       "topic": "登船前的虚惊一场",
+      "picture": "清晨的港口路口，车已停稳，司机下车关心刚才突然转弯的骑车人，对方伸出了手。",
       "paragraphs": [
         [
           ["After a smooth visa process, I was ready for my first sea voyage.", "顺利办完签证手续后，我准备好踏上人生第一次航海之旅。"],
@@ -1547,6 +1596,7 @@
       "id": "placement-04-50",
       "title": "Twenty Miles Along the Coast",
       "topic": "沿海二十英里骑行记",
+      "picture": "海岸公路旁，骑行者扶着自行车听当地人指路，远处的山坡上长着橄榄树。",
       "paragraphs": [
         [
           ["Before I went abroad, I had no doubt it would be a challenging affair, yet I planned a bicycle trip of twenty miles daily.", "出国前，我毫不怀疑这会是一趟充满挑战的行程，但我依然计划了每天二十英里的骑行。"],
@@ -1559,6 +1609,7 @@
       "id": "placement-04-51",
       "title": "Setting Out for University",
       "topic": "启程奔赴大学新篇",
+      "picture": "黎明时分，一名即将上大学的年轻人拉着行李走下楼，爸爸在门口送别。",
       "paragraphs": [
         [
           ["At dawn, I carried my bags downstairs, fighting back a tear as I set off for the airport—the road to my university programme.", "黎明时分，我提着行李走下楼，强忍泪水动身前往机场——那是通往大学新项目的起点。"],
