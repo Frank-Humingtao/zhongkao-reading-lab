@@ -4,6 +4,7 @@
 
 import { loadManifest, vocabSources } from "./content.js";
 import { loadWordCatalog } from "./vocab-context.js";
+import { summarizeVolume } from "./reading-volume.js";
 import {
   PROGRESS_API,
   TOKEN_KEY,
@@ -81,6 +82,7 @@ async function boot() {
   let selectedDay = "all";
   let catalog = null;
   let catalogTask = null;
+  let volumeSources = [];
   let currentPronunciation;
 
   const $ = id => document.getElementById(id);
@@ -145,6 +147,7 @@ async function boot() {
     if (demoMode || catalogTask) return;
     catalogTask = loadWordCatalog(readSiteFile).then(loaded => {
       catalog = loaded;
+      volumeSources = loaded.volumeSources ?? [];
       render();
     }).catch(() => {
       catalogTask = null;
@@ -318,6 +321,15 @@ async function boot() {
     const state = aggregateVocab(demoMode ? demoSources() : loadSources(), { known: catalog?.headwords });
     if (selectedDay !== "all" && !state.days.some(day => day.key === selectedDay)) selectedDay = "all";
 
+    const volume = summarizeVolume(volumeSources, Date.now(), {
+      getItem: key => localStorage.getItem(key)
+    });
+    const volumeNote = $("reading-volume");
+    volumeNote.hidden = demoMode;
+    volumeNote.textContent = "今日阅读 " + volume.todayWords + " 词";
+    volumeNote.dataset.date = volume.today;
+    volumeNote.dataset.words = String(volume.todayWords);
+
     $("word-count").textContent = String(state.count);
     $("demo-banner").hidden = !demoMode;
     $("empty-note").hidden = demoMode || state.count !== 0;
@@ -465,11 +477,15 @@ async function boot() {
   });
   window.addEventListener("online", () => requestSync());
   document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "visible") requestSync();
+    if (document.visibilityState === "visible") {
+      render();
+      requestSync();
+    }
   });
 
   showConnection();
   render();
+  ensureCatalog();
   if (!demoMode && githubToken) requestSync();
 }
 

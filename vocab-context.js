@@ -195,14 +195,20 @@ export async function loadWordCatalog(readText) {
     loadDictionary(readText), loadManifest(readText), loadBaseDictionary(readText)
   ]);
   const editions = {};
+  const volumeSources = [];
   let placement = null;
   await Promise.all(collections.map(async collection => {
     const { data } = await loadCollection(readText, collection);
     if (!data) return;
+    volumeSources.push({
+      id: collection.version,
+      recordsKey: collection.recordsKey,
+      stories: collection.legacyScreening ? data.lessons : data.stories
+    });
     if (collection.legacyScreening) placement = data;
     else editions[collection.version] = data;
   }));
-  return buildCatalog({
+  const catalog = buildCatalog({
     screening: { dictionary: dictionary.dictionary, forms: dictionary.forms, lessons: placement?.lessons },
     bilingual: placement?.chinese || {},
     extraMeanings: dictionary.extraMeanings || {},
@@ -211,6 +217,8 @@ export async function loadWordCatalog(readText) {
     trialGlossary: placement?.legacy?.trialGlossary || null,
     editions
   });
+  catalog.volumeSources = volumeSources;
+  return catalog;
 }
 
 // The words no source explains (collection, word list, base dictionary), per
