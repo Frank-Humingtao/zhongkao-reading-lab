@@ -1,13 +1,23 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { addTerm, atSentenceStart, collectionGlossary, createWordMeaning, refreshTerms } from "./word-meaning.js";
+import { addTerm, atSentenceStart, collectionGlossary, conciseMeaning, createWordMeaning, refreshTerms } from "./word-meaning.js";
 import { buildCatalog, loadWordCatalog, unexplainedNotice, unexplainedWords } from "./vocab-context.js";
 import { checkLibrary, loadBaseDictionary } from "./content.js";
 
 const wordList = JSON.parse(readFileSync("content/dictionary.json", "utf8"));
 const meanings = createWordMeaning(wordList);
 const listMeaning = word => wordList.dictionary[word][1];
+
+test("an inline dictionary hint keeps the first sense per part of speech", () => {
+  assert.equal(conciseMeaning("n. 粉；粉末；火药 vt. 搽粉于；搽粉；撒粉"), "n. 粉 vt. 搽粉于");
+  assert.equal(conciseMeaning("n. 粉；粉末； 火药；尘土；vt. 使成粉末；撒粉；搽粉于；vi. 搽粉；变成粉末"),
+    "n. 粉 vt. 使成粉末 vi. 搽粉");
+  assert.equal(conciseMeaning("n. 书；书籍；帐簿 v. 登记；预订"), "n. 书 v. 登记");
+  assert.equal(conciseMeaning("网；网络；净"), "网");
+  assert.equal(conciseMeaning("vt. 使(马,鹰等)戴鞍；使负担 n. 鞍"), "vt. 使(马,鹰等)戴鞍 n. 鞍");
+  assert.equal(conciseMeaning(""), "");
+});
 
 test("word-list headwords count as their own form", () => {
   const lookup = meanings.forLesson().lookup;

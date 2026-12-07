@@ -4,7 +4,7 @@
 
 import { LETTERS, findCollection, loadBaseDictionary, loadCollection, loadDictionary, loadManifest, storyPicture } from "./content.js";
 import { readingPlainText, splitSentences } from "./vocab-context.js";
-import { addTerm, atSentenceStart, awaitsBaseDictionary, collectionGlossary, createWordMeaning, refreshTerms } from "./word-meaning.js";
+import { addTerm, atSentenceStart, awaitsBaseDictionary, collectionGlossary, conciseMeaning, createWordMeaning, refreshTerms } from "./word-meaning.js";
 
 // Site files, read fresh so a collection published a minute ago shows up.
 async function readSiteFile(path) {
@@ -386,21 +386,13 @@ function renderInlineGlosses() {
       loadBaseDictionaryOnce();
       continue;
     }
-    const meaning = term.meaning || "暂无中文释义";
+    const meaning = conciseMeaning(term.meaning) || "暂无中文释义";
     const fixed = word.nextElementSibling?.hasAttribute("data-fixed-gloss") ? word.nextElementSibling : null;
     if (fixed?.textContent === "（" + meaning + "）") continue;
     const gloss = document.createElement("span");
     gloss.className = "inline-gloss";
     gloss.lang = "zh-CN";
-    gloss.append("（" + meaning);
-    // A base-dictionary meaning is general, not written for this story.
-    if (term.source === "base-dictionary") {
-      const mark = document.createElement("span");
-      mark.className = "gloss-source";
-      mark.textContent = "词典";
-      gloss.append(mark);
-    }
-    gloss.append("）");
+    gloss.textContent = "（" + meaning + "）";
     (fixed || word).after(gloss);
   }
 }

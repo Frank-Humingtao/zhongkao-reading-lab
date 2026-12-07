@@ -15,6 +15,31 @@ import { baseForm } from "./base-form.js";
 
 export const PROPER_NOUN = "专有名词";
 
+// A tapped word needs a quick hint, not its full entry: keep the first sense for
+// each part of speech. Commas inside brackets stay inside that sense.
+function firstSense(text) {
+  let depth = 0;
+  for (let index = 0; index < text.length; index++) {
+    const char = text[index];
+    if ("(（[【".includes(char)) depth++;
+    if (")）]】".includes(char)) depth = Math.max(0, depth - 1);
+    if (depth === 0 && ",，;；".includes(char)) return text.slice(0, index).trim();
+  }
+  return text.trim();
+}
+
+export function conciseMeaning(meaning) {
+  const text = String(meaning || "").trim();
+  const parts = [...text.matchAll(/(?:^|[\s;；])((?:[a-z]+\.\s*(?:[&/,]\s*)?)+)/g)];
+  if (!parts.length) return firstSense(text);
+  return parts.map((part, index) => {
+    const start = part.index + part[0].length;
+    const end = parts[index + 1]?.index ?? text.length;
+    const sense = firstSense(text.slice(start, end));
+    return sense ? part[1].trim().replace(/\s+/g, " ") + " " + sense : "";
+  }).filter(Boolean).join(" ");
+}
+
 // Forms base-form.js leaves alone, tried only when they lead to a meaning:
 // comparatives and superlatives (taller, wider, bigger, happier, safest),
 // -men plurals (fishermen), plurals of words ending in -u (menus), and a hyphenated
