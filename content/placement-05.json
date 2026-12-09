@@ -1409,6 +1409,7 @@
   "stories": [
     {
       "id": "placement-05-01",
+      "picture": "会议室里，年轻的会计助理把季度评估报告摊开给经理看，银发客户坐在桌旁，平静地听他们讨论开支。",
       "title": "Reviewing the Quarterly Numbers",
       "topic": "季度财报复盘会",
       "paragraphs": [
@@ -1422,6 +1423,7 @@
     },
     {
       "id": "placement-05-02",
+      "picture": "当地拍卖会上，拍卖师举起木槌指向一排古董木椅，一位买家握着竞价牌，深吸一口气。",
       "title": "Staying Calm at the Auction",
       "topic": "拍卖会上的冷静竞价",
       "paragraphs": [
@@ -1435,6 +1437,7 @@
     },
     {
       "id": "placement-05-03",
+      "picture": "邻里食品市集里，肉铺师傅在木柜台后招呼顾客，一位年轻求职者站在柜台边，市集创办人微笑着迎上前。",
       "title": "Building a Neighborhood Market",
       "topic": "打造社区市集",
       "paragraphs": [
