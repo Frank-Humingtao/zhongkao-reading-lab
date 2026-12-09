@@ -1346,6 +1346,7 @@
     },
     {
       "id": "placement-07-07",
+      "picture": "大学阶梯教室外，教授和学生们围在一起看旧档案，讨论战时普通人怎样救助平民。",
       "title": "Remembering Wartime Civilians",
       "topic": "铭记战时平民的奉献",
       "paragraphs": [
@@ -1371,6 +1372,7 @@
     },
     {
       "id": "placement-07-09",
+      "picture": "法庭里，退休警探低头仔细查看一份不起眼的海关档案，法官和其他人坐在一旁。",
       "title": "Justice in the Smuggling Trial",
       "topic": "走私案庭审中的正义",
       "paragraphs": [
@@ -1383,6 +1385,7 @@
     },
     {
       "id": "placement-07-10",
+      "picture": "古埃及文物展厅里，几名学生隔着玻璃围观一块刻有花纹的石立方。",
       "title": "From Ancient Relics to Modern Kindness",
       "topic": "从古老文物到今日善意",
       "paragraphs": [
@@ -1395,6 +1398,7 @@
     },
     {
       "id": "placement-07-11",
+      "picture": "埃及大使馆的讲座厅里，抱着模型船的女历史学家指向窗外，河面上几盏纸灯笼正缓缓漂远。",
       "title": "A Lecture at the Embassy",
       "topic": "大使馆里的历史讲座",
       "paragraphs": [
@@ -1408,6 +1412,7 @@
     },
     {
       "id": "placement-07-12",
+      "picture": "乡村博物馆里，穿深蓝西装的欧洲女律师和戴着白手套的年长男馆员一起查看刚归还的椭圆形民间画作，旁边放着她带来的案卷。",
       "title": "The Eyewitness Account",
       "topic": "目击者的证词",
       "paragraphs": [
@@ -1421,6 +1426,7 @@
     },
     {
       "id": "placement-07-13",
+      "picture": "法德边境小镇的档案室里，灰胡子档案员在铺开的旧地图旁找到了羊皮纸记录，来访者从对面探身观看。",
       "title": "Crossing the Old Frontier",
       "topic": "跨越旧边境",
       "paragraphs": [
@@ -1433,6 +1439,7 @@
     },
     {
       "id": "placement-07-14",
+      "picture": "博物馆展厅里，策展人陪一位参观者隔着展柜静静阅读抢救回来的士兵家书，邻柜陈列着旧旗帜。",
       "title": "Restoring a Relic of History",
       "topic": "修复历史遗物",
       "paragraphs": [
@@ -1446,6 +1453,7 @@
     },
     {
       "id": "placement-07-15",
+      "picture": "爱尔兰的本地培训室里，一位教师耐心地向刚搬来的学员示范柳条篮的编法。",
       "title": "A Fair Start in Ireland",
       "topic": "爱尔兰的公平起点",
       "paragraphs": [
@@ -1459,6 +1467,7 @@
     },
     {
       "id": "placement-07-16",
+      "picture": "明亮的法庭里，律师穿过人群走到当事人身旁提出和解，旁边的证物桌上摆着一把雕花古刀。",
       "title": "A Fair Judgement in Court",
       "topic": "法庭上的公正裁决",
       "paragraphs": [
@@ -1472,6 +1481,7 @@
     },
     {
       "id": "placement-07-17",
+      "picture": "临海的阳台上，市长和来自中东的部长并肩讨论文化交流，远处海面上依稀可见船只。",
       "title": "The Coastal Peace Forum",
       "topic": "沿海和平论坛",
       "paragraphs": [
@@ -1485,6 +1495,7 @@
     },
     {
       "id": "placement-07-18",
+      "picture": "雨天清晨，丹尼尔独自站在国家纪念碑前沉思，脚下的石板路映着湿润的天光。",
       "title": "Returning to the National Monument",
       "topic": "重返国家纪念碑",
       "paragraphs": [
@@ -1498,6 +1509,7 @@
     },
     {
       "id": "placement-07-19",
+      "picture": "傍晚的检查站旁，谈判人员在桌前商量救援车辆的过桥次序，几辆满载物资的卡车停在远处等候。",
       "title": "A Peaceful Border Negotiation",
       "topic": "和平的边境谈判",
       "paragraphs": [
@@ -1511,6 +1523,7 @@
     },
     {
       "id": "placement-07-20",
+      "picture": "社区礼堂里，男警员和女警员站在投影幕旁向居民介绍如何维护街道安全。",
       "title": "The Community Safety Forum",
       "topic": "社区安全论坛",
       "paragraphs": [
@@ -1524,6 +1537,7 @@
     },
     {
       "id": "placement-07-21",
+      "picture": "法庭里，女法官神情严肃地谈及保护文化遗产，证物桌上放着被追回的古石雕。",
       "title": "Protecting Ancient Relics",
       "topic": "守护古代文物",
       "paragraphs": [
@@ -1537,6 +1551,7 @@
     },
     {
       "id": "placement-07-22",
+      "picture": "工厂休息室里，厂主和一位退休工人坐在同一张桌前，认真商量保障工人平等的新规。",
       "title": "A Debate on Fair Reform",
       "topic": "关于公平改革的讨论",
       "paragraphs": [
@@ -1563,6 +1578,7 @@
     },
     {
       "id": "placement-07-24",
+      "picture": "来自波士顿的教授刚结束关于走出奴隶制的演讲，礼堂里的学生起身为她鼓掌。",
       "title": "A Historian's Visit",
       "topic": "历史学家的来访",
       "paragraphs": [
@@ -1576,6 +1592,7 @@
     },
     {
       "id": "placement-07-25",
+      "picture": "秋日的日内瓦档案馆大厅里，一位带着密封文件袋的访客停下脚步，和其他人一起看玻璃柜中的古矛。",
       "title": "The Swiss Envoy's Packet",
       "topic": "瑞士特使的信封",
       "paragraphs": [
@@ -2042,6 +2059,7 @@
     },
     {
       "id": "placement-07-60",
+      "picture": "室内泳池的深水泳道里，玛雅在游泳课上专心游完一圈，教练站在池边观察她的动作。",
       "title": "Laps That Refresh",
       "topic": "泳池里的舒压时光",
       "paragraphs": [
@@ -2055,6 +2073,7 @@
     },
     {
       "id": "placement-07-61",
+      "picture": "西海岸的悬崖步道旁，丹尼尔把背包搁在一排木桩边，和老同学并肩坐在长椅上望向崖下的沉船残骸。",
       "title": "Resting by the West Coast",
       "topic": "西海岸边的休憩",
       "paragraphs": [
@@ -2068,6 +2087,7 @@
     },
     {
       "id": "placement-07-62",
+      "picture": "受伤休养的午后，利亚姆坐在窗边静静望着西部陡峭的山脊，窗帘被缝隙透进来的冷风轻轻掀起。",
       "title": "Two Weeks of Patience",
       "topic": "两周的静养与反思",
       "paragraphs": [
@@ -2081,6 +2101,7 @@
     },
     {
       "id": "placement-07-63",
+      "picture": "开往西部的火车上，诺拉捧着热饮和邻座老师交谈，一摞用细绳捆好的书放在窗台边。",
       "title": "Westbound by Train",
       "topic": "西行火车上的新起点",
       "paragraphs": [
@@ -2107,6 +2128,7 @@
     },
     {
       "id": "placement-07-65",
+      "picture": "粉红和淡黄色玫瑰投下的树荫里，爷爷坐在花园长椅上用平板电脑写自己的故事。",
       "title": "Writing in the Garden Shade",
       "topic": "花荫下的回忆录",
       "paragraphs": [
@@ -2120,6 +2142,7 @@
     },
     {
       "id": "placement-07-66",
+      "picture": "刚搬进小公寓的人站在小厨房里做简单甜点，门口的园艺邻居身边跟着一只轻摇尾巴的小猫。",
       "title": "A Studio of One's Own",
       "topic": "属于自己的小天地",
       "paragraphs": [
@@ -2133,6 +2156,7 @@
     },
     {
       "id": "placement-07-67",
+      "picture": "天气突然变坏的广场上，利奥在著名喷泉旁耐心引导等候的游客，铁皮指示牌在风里摇晃。",
       "title": "Patience at the Fountain",
       "topic": "喷泉广场的守望",
       "paragraphs": [
@@ -2146,6 +2170,7 @@
     },
     {
       "id": "placement-07-68",
+      "picture": "社区中心大厅里，四个孩子围着桌子折小纸船，一个小男孩把新折的船轻轻放进浅水盘。",
       "title": "Paper Boats in the Lobby",
       "topic": "社区大厅里的纸船",
       "paragraphs": [
@@ -2160,6 +2185,7 @@
     },
     {
       "id": "placement-07-69",
+      "picture": "洪水后重新开张的咖啡馆里，店主在修好的木柜台边微笑着跟克拉拉聊天，其他客人坐在窗前。",
       "title": "The Rebuilt Café",
       "topic": "洪水后重开的咖啡馆",
       "paragraphs": [
@@ -2173,6 +2199,7 @@
     },
     {
       "id": "placement-07-70",
+      "picture": "山谷景色清晰可见的窗前，高个子外婆和双胞胎一起用软纸包裹彩绘瓷盘，她手里还捧着要送给他们的一只碗。",
       "title": "Grandmother's Porcelain",
       "topic": "外婆的青花瓷盘",
       "paragraphs": [
@@ -2187,6 +2214,7 @@
     },
     {
       "id": "placement-07-71",
+      "picture": "校园戏剧投稿完成后，梅和围坐在排练桌旁的朋友们举起苹果汁庆祝，桌角放着刚交完的剧本。",
       "title": "After the Final Script",
       "topic": "交稿后的苹果汁干杯",
       "paragraphs": [
@@ -2200,6 +2228,7 @@
     },
     {
       "id": "placement-07-72",
+      "picture": "临近中午，坐在鱼缸旁的萨姆一边听导师的电话，一边用削尖的铅笔填写奖学金申请表。",
       "title": "Before the Noon Deadline",
       "topic": "午间截止前的坚持",
       "paragraphs": [
@@ -2213,6 +2242,7 @@
     },
     {
       "id": "placement-07-73",
+      "picture": "天还没亮，欧文已经系好围裙站在烘焙坊的工作台前，身后温暖的烤箱里摆着一炉面包。",
       "title": "Morning Loaves",
       "topic": "静谧街区的清晨面包房",
       "paragraphs": [
@@ -2227,6 +2257,7 @@
     },
     {
       "id": "placement-07-74",
+      "picture": "安静的清晨，小提琴老师对着摄像头微笑示范，屏幕里的学生跟着举弓，白色小狗伏在她脚边。",
       "title": "Online Violin Lessons",
       "topic": "镜头前的提琴课",
       "paragraphs": [
